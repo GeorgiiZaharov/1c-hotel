@@ -246,6 +246,11 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>БронированиеНомеров</Subsystem>
+			<Role>Администратор</Role>
+			<Role>Кассир</Role>
+			<Role>ОбслуживающийПерсонал</Role>
+			<Role>Портье</Role>
+			<Role>Управляющий</Role>
 			<Catalog>НомернойФонд</Catalog>
 			<Catalog>ПомещениеОтеля</Catalog>
 			<Catalog>Сотрудники</Catalog>

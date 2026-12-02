@@ -21,6 +21,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.РасписаниеДоступностиПомещений</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Сотрудники</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Услуги</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СтоимостьНомеров</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

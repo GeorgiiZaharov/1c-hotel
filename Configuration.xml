@@ -258,6 +258,7 @@
 			<Enum>ТипНомера</Enum>
 			<Enum>ЕдиницаИзмеренияУслуг</Enum>
 			<InformationRegister>РасписаниеДоступностиПомещений</InformationRegister>
+			<InformationRegister>СтоимостьНомеров</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

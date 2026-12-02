@@ -35,7 +35,7 @@
 		</Metadata>
 		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента" id="fadb56a4-0602-43cc-95a6-97f5897a9a89" configVersion="e167a9776cc8be438b4e1ec78ec59d3800000000"/>
 		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента.Form" id="fadb56a4-0602-43cc-95a6-97f5897a9a89.0" configVersion="a1a1c5deb020af4a8eca1a305cfd8f2000000000"/>
-		<Metadata name="Configuration.Конфигурация" id="007e2479-9bb3-4dbc-a2c3-2e33e0b02c1b" configVersion="4505d44cb7197342bd72f9f77906b51b00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="007e2479-9bb3-4dbc-a2c3-2e33e0b02c1b" configVersion="9a6f0cd9a9c66c4cb526972cc5778a6000000000"/>
 		<Metadata name="Enum.ЕдиницаИзмеренияУслуг" id="c698a200-a070-448e-b739-58ec8a3fcde2" configVersion="bcb855f62c203f43a33744a3a87a802700000000">
 			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.День" id="44383c7f-8eb7-49c1-bfd2-b001438e5558"/>
 			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.УсловнаяЕдиница" id="681a8a53-bcd4-48ec-a56b-6adefaa89438"/>
@@ -56,6 +56,13 @@
 		</Metadata>
 		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Form.ФормаЗаписи" id="62307d63-0095-469b-bb36-63b886347503" configVersion="d139385478530f40a989b3c234a3971300000000"/>
 		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Form.ФормаЗаписи.Form" id="62307d63-0095-469b-bb36-63b886347503.0" configVersion="c8f8a56743a16b47a6f48a7dcad8e81e00000000"/>
+		<Metadata name="InformationRegister.СтоимостьНомеров" id="4b9deda7-8879-4e45-ba7f-756f928a96db" configVersion="2ed901b58fa0a144803172c96e354e7000000000">
+			<Metadata name="InformationRegister.СтоимостьНомеров.Dimension.МаксимальноеКоличествоГостей" id="79a28f73-1e62-4f67-b26c-5ddacda3201c"/>
+			<Metadata name="InformationRegister.СтоимостьНомеров.Resource.Стоимость" id="9b0ae35f-ad60-41ec-8f76-6b0ff7731455"/>
+			<Metadata name="InformationRegister.СтоимостьНомеров.Dimension.ТипНомера" id="ffda4414-2772-4a42-a069-61cab77573eb"/>
+		</Metadata>
+		<Metadata name="InformationRegister.СтоимостьНомеров.Form.ФормаЗаписи" id="6ef19d63-b8f5-4667-a79f-2eb3d3d237d3" configVersion="c9826f5fccc6d148a65a063105850d3800000000"/>
+		<Metadata name="InformationRegister.СтоимостьНомеров.Form.ФормаЗаписи.Form" id="6ef19d63-b8f5-4667-a79f-2eb3d3d237d3.0" configVersion="4110b1391edb7f40832c82a9df909f6900000000"/>
 		<Metadata name="Language.Русский" id="3865a799-21d1-4a01-a61f-82ecaf91a492" configVersion="4bba5bca77344245a59cd6c54cb1e34600000000"/>
 		<Metadata name="Role.Администратор" id="e241badd-9def-40c1-9871-eb583334fa67" configVersion="7f2c1706132e764fad3323b13103e37000000000"/>
 		<Metadata name="Role.Администратор.Rights" id="e241badd-9def-40c1-9871-eb583334fa67.0" configVersion="e1d5cff9f5136048ac1870b2e4bce25500000000"/>
@@ -67,6 +74,6 @@
 		<Metadata name="Role.Портье.Rights" id="d993c4eb-0bc8-4632-a92a-b8273c5e7df9.0" configVersion="bc2d2d3ef13f6e4d9d2631ed1a14104800000000"/>
 		<Metadata name="Role.Управляющий" id="6de3613d-871a-455b-9332-d9aa89fa13eb" configVersion="b372cb52d073a349a5571dbea2ba644000000000"/>
 		<Metadata name="Role.Управляющий.Rights" id="6de3613d-871a-455b-9332-d9aa89fa13eb.0" configVersion="0d1adeffdccacd43a96545b48e371fc600000000"/>
-		<Metadata name="Subsystem.БронированиеНомеров" id="c940a47e-5a5a-4fc4-9eec-543b435bebdc" configVersion="8f808fa6b2286949882306194b4641fd00000000"/>
+		<Metadata name="Subsystem.БронированиеНомеров" id="c940a47e-5a5a-4fc4-9eec-543b435bebdc" configVersion="f14575bc1f24f74699baad55cb43fc1e00000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

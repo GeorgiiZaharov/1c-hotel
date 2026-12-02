@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.НомернойФонд" id="976f5ba1-9f44-490d-beac-aeb8c97c8033" configVersion="018b2ae7eba6e5469431b1c65847e18900000000">
+			<Metadata name="Catalog.НомернойФонд.Attribute.МаксимальноеКоличествоГостей" id="5ce71434-ba52-4e0a-a58b-6a5d7aa90ae7"/>
+			<Metadata name="Catalog.НомернойФонд.Attribute.Номер" id="90651943-00a4-41cb-97aa-305d8252fb49"/>
+			<Metadata name="Catalog.НомернойФонд.Attribute.Этаж" id="9c6b3230-49fa-4a35-a403-03182a17779a"/>
+			<Metadata name="Catalog.НомернойФонд.Attribute.ТипНомера" id="c75872d7-1487-49f5-bba4-e0dcded47d5e"/>
+			<Metadata name="Catalog.НомернойФонд.Attribute.Площадь" id="c8b9c521-3290-4daf-8649-7b1a4c89b151"/>
+			<Metadata name="Catalog.НомернойФонд.Attribute.КоличествоКомнат" id="e0b74bec-fe3c-4277-8e8a-caaf8e762483"/>
+		</Metadata>
+		<Metadata name="Catalog.НомернойФонд.Form.ФормаЭлемента" id="292e7b07-02ee-40be-b638-d424176c79ab" configVersion="00b94d9cb0f5af41909d72ad0a4da90b00000000"/>
+		<Metadata name="Catalog.НомернойФонд.Form.ФормаЭлемента.Form" id="292e7b07-02ee-40be-b638-d424176c79ab.0" configVersion="f0c1f1f3f4be954a84971dd3194cba1200000000"/>
+		<Metadata name="Catalog.НомернойФонд.ObjectModule" id="976f5ba1-9f44-490d-beac-aeb8c97c8033.0" configVersion="d58fa51c4702ce43b38508e77c2e4cb400000000"/>
+		<Metadata name="Catalog.ПомещениеОтеля" id="525071a1-2978-4dd1-94a5-94498eb56288" configVersion="8bd846bdd5752a468a0cfcfb0da8a84e00000000">
+			<Metadata name="Catalog.ПомещениеОтеля.Attribute.Вместимость" id="77e9280e-ee0f-47f7-8262-5d45263affd8"/>
+		</Metadata>
+		<Metadata name="Catalog.ПомещениеОтеля.Form.ФормаЭлемента" id="bcdea45e-f018-4446-b0dd-1ea2797a25cb" configVersion="902e5b686b52204b98e162cf879fa81100000000"/>
+		<Metadata name="Catalog.ПомещениеОтеля.Form.ФормаЭлемента.Form" id="bcdea45e-f018-4446-b0dd-1ea2797a25cb.0" configVersion="acc4405cf05dfb4787e5d8b1a982226f00000000"/>
+		<Metadata name="Catalog.Сотрудники" id="c61f4b56-7575-4668-8dd6-7bd8d0b75b85" configVersion="a4bbb1c94639044bbc3442a881a653b400000000">
+			<Metadata name="Catalog.Сотрудники.Attribute.Телефон" id="98788c92-6aa4-4b05-89ba-ef4ab161e71a"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.АдресПроживания" id="d5f9eec1-37c9-4595-b507-2cf647039cd1"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.Фамилия" id="d84d4fd0-eb06-4e6a-ab24-b9a067141102"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.Имя" id="dff57626-e131-44f6-959b-7fd8b6196ed6"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.ДатаРождения" id="ea03ac81-8ef3-439d-b487-f908df05df43"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.Отчество" id="fe02bbff-cf5b-49a4-baa0-4c5a16803175"/>
+		</Metadata>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента" id="3a703bab-b28e-4be3-8290-af69bcfa8c90" configVersion="fc8fe53c7cecea46af97310bfd2178ff00000000"/>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента.Form" id="3a703bab-b28e-4be3-8290-af69bcfa8c90.0" configVersion="a1f5bc9fe8103742b949272c68a51adc00000000"/>
+		<Metadata name="Catalog.Сотрудники.ObjectModule" id="c61f4b56-7575-4668-8dd6-7bd8d0b75b85.0" configVersion="c6ba523bf2c83e49a34de02e64efacf000000000"/>
+		<Metadata name="Catalog.Услуги" id="a46dab61-e0b5-4c71-8455-2bd7ab452f9e" configVersion="b51c813f4dba5748bc550f3d32b1739b00000000">
+			<Metadata name="Catalog.Услуги.Attribute.ЕдиницаИзмерения" id="1f660833-df4d-437a-a66d-5f6b76cca7d5"/>
+			<Metadata name="Catalog.Услуги.Attribute.Помещение" id="4fc325fd-77e6-4789-979f-305662835170"/>
+			<Metadata name="Catalog.Услуги.Attribute.Описание" id="687d5295-e6ad-4ac9-aee4-3e28e64045bc"/>
+		</Metadata>
+		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента" id="fadb56a4-0602-43cc-95a6-97f5897a9a89" configVersion="2b6ea1b96c54504591f68c0328726bdc00000000"/>
+		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента.Form" id="fadb56a4-0602-43cc-95a6-97f5897a9a89.0" configVersion="a39535829290744db8e2e98096adad5b00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="007e2479-9bb3-4dbc-a2c3-2e33e0b02c1b" configVersion="55918fe51d105c4dac6b37035d9a006600000000"/>
+		<Metadata name="Enum.ЕдиницаИзмеренияУслуг" id="c698a200-a070-448e-b739-58ec8a3fcde2" configVersion="fc18e05c24c8b14d9e5666e51e3f86fe00000000">
+			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.День" id="44383c7f-8eb7-49c1-bfd2-b001438e5558"/>
+			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.УсловнаяЕдиница" id="681a8a53-bcd4-48ec-a56b-6adefaa89438"/>
+			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.Сеанс" id="749e8dd2-6d43-4b6a-a47a-493fd5f06246"/>
+			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.Час" id="9ee07ec3-d010-4acd-a6a1-716a8ee7a79f"/>
+			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.Абонимент" id="b1bb91cf-b19e-416b-b7a0-ed3e7bf6a790"/>
+		</Metadata>
+		<Metadata name="Enum.ТипНомера" id="cc606a57-a373-4bec-abce-d7a5b990d2e8" configVersion="caba60bc951e7c4f87ce82d1710c35b600000000">
+			<Metadata name="Enum.ТипНомера.EnumValue.Стандарт" id="03d87d64-facd-4c80-a47f-c225447fa607"/>
+			<Metadata name="Enum.ТипНомера.EnumValue.Люкс" id="63a73fbe-7b4e-412f-b946-23b3fa8ab03e"/>
+			<Metadata name="Enum.ТипНомера.EnumValue.Семейный" id="cba0a401-9c53-4bef-82bc-eb4fd9bc4a02"/>
+		</Metadata>
+		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений" id="e80e6137-d256-4c7d-bda3-f5638b71e2a1" configVersion="4b18d093e963c44489d4f3bd00ea43af00000000">
+			<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Resource.ВремяНачалаРаботы" id="1bd27248-9c7c-41ac-b841-c4a736ebf3dc"/>
+			<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Resource.ВремяОкончанияРаботы" id="2cc0ddb4-f003-40be-a2e9-01dd4db70c47"/>
+			<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Dimension.Дата" id="e1eccaf6-eebe-480b-9786-727e138764aa"/>
+			<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Dimension.Помещение" id="ecbf0450-97e1-4fdf-b60f-944bfe8c03f9"/>
+		</Metadata>
+		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Form.ФормаЗаписи" id="62307d63-0095-469b-bb36-63b886347503" configVersion="39714254207ccd4993cb2f55686c784100000000"/>
+		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Form.ФормаЗаписи.Form" id="62307d63-0095-469b-bb36-63b886347503.0" configVersion="b6bdbb204c753e40a57d3ec92712826400000000"/>
+		<Metadata name="Language.Русский" id="3865a799-21d1-4a01-a61f-82ecaf91a492" configVersion="3d8b5f3add518840bf58fd0c8c671c2800000000"/>
+		<Metadata name="Subsystem.БронированиеНомеров" id="c940a47e-5a5a-4fc4-9eec-543b435bebdc" configVersion="f2a4b60d9e5b484ca53fac0da0f4bb7600000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

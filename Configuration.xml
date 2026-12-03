@@ -246,6 +246,7 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>БронированиеНомеров</Subsystem>
+			<Subsystem>УслугиИРазмещениеГостей</Subsystem>
 			<Role>Администратор</Role>
 			<Role>Кассир</Role>
 			<Role>ОбслуживающийПерсонал</Role>
@@ -260,10 +261,14 @@
 			<Catalog>Гости</Catalog>
 			<Document>БронированиеНомера</Document>
 			<Document>ОтменаБрони</Document>
+			<Document>РазмещениеГостей</Document>
+			<Document>ОплатаПроживания</Document>
+			<Document>УслугиОтеля</Document>
 			<Enum>ТипНомера</Enum>
 			<Enum>ЕдиницаИзмеренияУслуг</Enum>
 			<Enum>СтатусБронирования</Enum>
 			<Enum>ВидДокумента</Enum>
+			<Enum>СпособыОплаты</Enum>
 			<Report>ОтчетПоЗабронированнымНомерам</Report>
 			<InformationRegister>РасписаниеДоступностиПомещений</InformationRegister>
 			<InformationRegister>СтоимостьНомеров</InformationRegister>

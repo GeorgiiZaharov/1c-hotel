@@ -251,6 +251,8 @@
 			<Role>ОбслуживающийПерсонал</Role>
 			<Role>Портье</Role>
 			<Role>Управляющий</Role>
+			<CommonModule>АвтоматическоеСнятиеБрони</CommonModule>
+			<ScheduledJob>СнятиеБрони</ScheduledJob>
 			<Catalog>НомернойФонд</Catalog>
 			<Catalog>ПомещениеОтеля</Catalog>
 			<Catalog>Сотрудники</Catalog>

@@ -255,10 +255,17 @@
 			<Catalog>ПомещениеОтеля</Catalog>
 			<Catalog>Сотрудники</Catalog>
 			<Catalog>Услуги</Catalog>
+			<Catalog>Гости</Catalog>
+			<Document>БронированиеНомера</Document>
+			<Document>ОтменаБрони</Document>
 			<Enum>ТипНомера</Enum>
 			<Enum>ЕдиницаИзмеренияУслуг</Enum>
+			<Enum>СтатусБронирования</Enum>
+			<Enum>ВидДокумента</Enum>
 			<InformationRegister>РасписаниеДоступностиПомещений</InformationRegister>
 			<InformationRegister>СтоимостьНомеров</InformationRegister>
+			<InformationRegister>БронированиеНомеров</InformationRegister>
+			<InformationRegister>СтоимостьУслуг</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

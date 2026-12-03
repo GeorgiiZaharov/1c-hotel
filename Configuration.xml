@@ -264,18 +264,40 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
-			<Subsystem>АрендаПомещений</Subsystem>
-			<Subsystem>УслугиОтеля</Subsystem>
-			<Subsystem>Отчеты</Subsystem>
-			<Catalog>Помещения</Catalog>
-			<Catalog>Гости</Catalog>
-			<Catalog>Услуги</Catalog>
-			<Document>АрендаПомещений</Document>
-			<Document>ОказаниеУслуг</Document>
-			<Enum>СпособыОплаты</Enum>
-			<Report>ОтчетОПродажах</Report>
-			<InformationRegister>ЗанятостьПомещений</InformationRegister>
-			<AccumulationRegister>ПродажиУслуг</AccumulationRegister>
+      <Subsystem>АрендаПомещений</Subsystem>
+      <Subsystem>УслугиОтеля</Subsystem>
+      <Subsystem>Отчеты</Subsystem>
+      <Subsystem>БронированиеНомеров</Subsystem>
+      <Role>Администратор</Role>
+      <Role>Кассир</Role>
+      <Role>ОбслуживающийПерсонал</Role>
+      <Role>Портье</Role>
+      <Role>Управляющий</Role>
+      <CommonModule>АвтоматическоеСнятиеБрони</CommonModule>
+      <ScheduledJob>СнятиеБрони</ScheduledJob>
+      <Catalog>НомернойФонд</Catalog>
+      <Catalog>ПомещениеОтеля</Catalog>
+      <Catalog>Сотрудники</Catalog>
+      <Catalog>Помещения</Catalog>
+      <Catalog>Услуги</Catalog>
+      <Catalog>Гости</Catalog>
+      <Document>БронированиеНомера</Document>
+      <Document>ОтменаБрони</Document>
+      <Document>АрендаПомещений</Document>
+      <Document>ОказаниеУслуг</Document>
+      <Enum>ТипНомера</Enum>
+      <Enum>ЕдиницаИзмеренияУслуг</Enum>
+      <Enum>СтатусБронирования</Enum>
+      <Enum>ВидДокумента</Enum>
+      <Enum>СпособыОплаты</Enum>
+      <Report>ОтчетПоЗабронированнымНомерам</Report>
+      <Report>ОтчетОПродажах</Report>
+      <InformationRegister>РасписаниеДоступностиПомещений</InformationRegister>
+      <InformationRegister>СтоимостьНомеров</InformationRegister>
+      <InformationRegister>БронированиеНомеров</InformationRegister>
+      <InformationRegister>СтоимостьУслуг</InformationRegister>
+      <InformationRegister>ЗанятостьПомещений</InformationRegister>
+      <AccumulationRegister>ПродажиУслуг</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

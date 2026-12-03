@@ -49,7 +49,7 @@
 		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента.Form" id="fadb56a4-0602-43cc-95a6-97f5897a9a89.0" configVersion="a1a1c5deb020af4a8eca1a305cfd8f2000000000"/>
 		<Metadata name="CommonModule.АвтоматическоеСнятиеБрони" id="4a5f3e65-ca53-4bfd-b5e6-3a2dc17e3be6" configVersion="f96eeeeb8976714088c1795e0e06b61e00000000"/>
 		<Metadata name="CommonModule.АвтоматическоеСнятиеБрони.Module" id="4a5f3e65-ca53-4bfd-b5e6-3a2dc17e3be6.0" configVersion="58419a936a7d1b4687b3504b704847a700000000"/>
-		<Metadata name="Configuration.Конфигурация" id="007e2479-9bb3-4dbc-a2c3-2e33e0b02c1b" configVersion="f918c708810caa4fbe6187ddf5e2da4c00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="007e2479-9bb3-4dbc-a2c3-2e33e0b02c1b" configVersion="cf01db52ee62c14b933a0d45c1bf6edf00000000"/>
 		<Metadata name="Document.БронированиеНомера" id="aac54e13-cfd2-4d13-9bdd-9dfaf1b16900" configVersion="3174ce80f9a3b54c97cace6b9dfbee0000000000">
 			<Metadata name="Document.БронированиеНомера.Attribute.ДатаЗаезда" id="20df8028-e20f-45d2-ab07-ddc7e2f61a98"/>
 			<Metadata name="Document.БронированиеНомера.TabularSection.Услуги.Attribute.Цена" id="2a8f9d13-755f-4a37-a47f-c6841dfeec02"/>
@@ -92,11 +92,11 @@
 			<Metadata name="Enum.ТипНомера.EnumValue.Люкс" id="63a73fbe-7b4e-412f-b946-23b3fa8ab03e"/>
 			<Metadata name="Enum.ТипНомера.EnumValue.Семейный" id="cba0a401-9c53-4bef-82bc-eb4fd9bc4a02"/>
 		</Metadata>
-		<Metadata name="InformationRegister.БронированиеНомеров" id="a06e1a60-e4c2-40b6-95c4-ffbf12315485" configVersion="023162654246414186b9314d64f0d32200000000">
+		<Metadata name="InformationRegister.БронированиеНомеров" id="a06e1a60-e4c2-40b6-95c4-ffbf12315485" configVersion="19fcd262036f884483ae7945aaa3a8fb00000000">
 			<Metadata name="InformationRegister.БронированиеНомеров.Resource.ДатаКонца" id="3604feed-122b-4187-98ea-708ae616ca3d"/>
 			<Metadata name="InformationRegister.БронированиеНомеров.Attribute.Гость" id="536c0914-feef-48d5-af19-8e5f488843d7"/>
 			<Metadata name="InformationRegister.БронированиеНомеров.Dimension.Номер" id="5cc23c01-b2eb-489b-af8d-0765c9da9d51"/>
-			<Metadata name="InformationRegister.БронированиеНомеров.Attribute.ДатаОтменыБрони" id="83e73229-04b3-4db2-bfad-b045ed394210"/>
+			<Metadata name="InformationRegister.БронированиеНомеров.Attribute.ДатаОтменаБрони" id="83e73229-04b3-4db2-bfad-b045ed394210"/>
 			<Metadata name="InformationRegister.БронированиеНомеров.Resource.ДатаНачала" id="85a71f9b-259c-46ab-98ff-4ea9131bc6f9"/>
 			<Metadata name="InformationRegister.БронированиеНомеров.Attribute.СтатусБрони" id="95e279be-d18d-42ec-bf9e-62ff8b8dedb4"/>
 		</Metadata>
@@ -124,6 +124,9 @@
 		<Metadata name="InformationRegister.СтоимостьУслуг.Form.ФормаЗаписи.Form" id="74cfa4f4-199b-4fd5-8335-7093955b32cc.0" configVersion="bf0b2aeeffe6834691ced93afb93aaee00000000"/>
 		<Metadata name="InformationRegister.СтоимостьУслуг.RecordSetModule" id="6fb239d2-fb9d-4b59-9a0a-35729ea15b84.1" configVersion="499f4c0c9f049d4c942275c1ea26495200000000"/>
 		<Metadata name="Language.Русский" id="3865a799-21d1-4a01-a61f-82ecaf91a492" configVersion="4bba5bca77344245a59cd6c54cb1e34600000000"/>
+		<Metadata name="Report.ОтчетПоЗабронированнымНомерам" id="f131286d-8521-4d12-ae3d-79429b8457d0" configVersion="80880d1f5f2faa48a79db9472e111d4200000000"/>
+		<Metadata name="Report.ОтчетПоЗабронированнымНомерам.Template.ОсновнаяСхемаКомпоновкиДанных" id="d2295897-477d-48f5-875e-f56eb5da9b68" configVersion="657763876f9b3e45afc7820dc1e6535200000000"/>
+		<Metadata name="Report.ОтчетПоЗабронированнымНомерам.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="d2295897-477d-48f5-875e-f56eb5da9b68.0" configVersion="439215c824b985458ec08c25eb46bf9300000000"/>
 		<Metadata name="Role.Администратор" id="e241badd-9def-40c1-9871-eb583334fa67" configVersion="7f2c1706132e764fad3323b13103e37000000000"/>
 		<Metadata name="Role.Администратор.Rights" id="e241badd-9def-40c1-9871-eb583334fa67.0" configVersion="e1d5cff9f5136048ac1870b2e4bce25500000000"/>
 		<Metadata name="Role.Кассир" id="eb089a3d-11e5-461f-b7b8-7b91d2b3e16f" configVersion="a32cb175a0741041921f286706fb4b6600000000"/>
@@ -134,8 +137,8 @@
 		<Metadata name="Role.Портье.Rights" id="d993c4eb-0bc8-4632-a92a-b8273c5e7df9.0" configVersion="bc2d2d3ef13f6e4d9d2631ed1a14104800000000"/>
 		<Metadata name="Role.Управляющий" id="6de3613d-871a-455b-9332-d9aa89fa13eb" configVersion="b372cb52d073a349a5571dbea2ba644000000000"/>
 		<Metadata name="Role.Управляющий.Rights" id="6de3613d-871a-455b-9332-d9aa89fa13eb.0" configVersion="0d1adeffdccacd43a96545b48e371fc600000000"/>
-		<Metadata name="ScheduledJob.СнятиеБрони" id="e80daf43-1948-4d71-8eb1-341f783c0998" configVersion="e8bdde81a197db45b7532be331c37cf300000000"/>
+		<Metadata name="ScheduledJob.СнятиеБрони" id="e80daf43-1948-4d71-8eb1-341f783c0998" configVersion="660f64e492c32c4c887204836832b99c00000000"/>
 		<Metadata name="ScheduledJob.СнятиеБрони.Schedule" id="e80daf43-1948-4d71-8eb1-341f783c0998.0" configVersion="6a2c885f2c2ad64b9dcc04df0152ae4900000000"/>
-		<Metadata name="Subsystem.БронированиеНомеров" id="c940a47e-5a5a-4fc4-9eec-543b435bebdc" configVersion="ff31330a57682642aa5ea19fa9e7357d00000000"/>
+		<Metadata name="Subsystem.БронированиеНомеров" id="c940a47e-5a5a-4fc4-9eec-543b435bebdc" configVersion="05552114e90d2c42b817a8a6bd948a4500000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

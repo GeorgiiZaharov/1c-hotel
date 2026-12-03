@@ -264,6 +264,7 @@
 			<Enum>ЕдиницаИзмеренияУслуг</Enum>
 			<Enum>СтатусБронирования</Enum>
 			<Enum>ВидДокумента</Enum>
+			<Report>ОтчетПоЗабронированнымНомерам</Report>
 			<InformationRegister>РасписаниеДоступностиПомещений</InformationRegister>
 			<InformationRegister>СтоимостьНомеров</InformationRegister>
 			<InformationRegister>БронированиеНомеров</InformationRegister>

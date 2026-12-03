@@ -189,11 +189,11 @@
 			</Attribute>
 			<Attribute uuid="83e73229-04b3-4db2-bfad-b045ed394210">
 				<Properties>
-					<Name>ДатаОтменыБрони</Name>
+					<Name>ДатаОтменаБрони</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Дата отмены брони</v8:content>
+							<v8:content>Дата отмена брони</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

@@ -1,42 +1,47 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<Configuration uuid="007e2479-9bb3-4dbc-a2c3-2e33e0b02c1b">
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Configuration uuid="8ffc3cbe-ce61-4589-b402-6382d3db6a6b">
 		<InternalInfo>
 			<xr:ContainedObject>
 				<xr:ClassId>9cd510cd-abfc-11d4-9434-004095e12fc7</xr:ClassId>
-				<xr:ObjectId>8f2414ab-0fa1-4bad-9c0f-f2674b8d2b19</xr:ObjectId>
+				<xr:ObjectId>be56d4b8-c99d-45cb-aed5-f562a9026e01</xr:ObjectId>
 			</xr:ContainedObject>
 			<xr:ContainedObject>
 				<xr:ClassId>9fcd25a0-4822-11d4-9414-008048da11f9</xr:ClassId>
-				<xr:ObjectId>c53f50e1-62a7-4193-bd7e-e9597a93d622</xr:ObjectId>
+				<xr:ObjectId>25c4ac18-979d-4687-98bf-458cea80c735</xr:ObjectId>
 			</xr:ContainedObject>
 			<xr:ContainedObject>
 				<xr:ClassId>e3687481-0a87-462c-a166-9f34594f9bba</xr:ClassId>
-				<xr:ObjectId>387ae204-e7c0-4967-9d35-9802d4662c95</xr:ObjectId>
+				<xr:ObjectId>5cc2c7a7-7f6a-4458-af6e-9e21d805c1bc</xr:ObjectId>
 			</xr:ContainedObject>
 			<xr:ContainedObject>
 				<xr:ClassId>9de14907-ec23-4a07-96f0-85521cb6b53b</xr:ClassId>
-				<xr:ObjectId>d8cb504a-0d95-4fb5-99b2-e428d245d30c</xr:ObjectId>
+				<xr:ObjectId>a14540f4-602b-4071-9c29-8cc315fdc9d3</xr:ObjectId>
 			</xr:ContainedObject>
 			<xr:ContainedObject>
 				<xr:ClassId>51f2d5d8-ea4d-4064-8892-82951750031e</xr:ClassId>
-				<xr:ObjectId>ccae3a5f-e6e1-47e1-a68b-9e9cb92dc461</xr:ObjectId>
+				<xr:ObjectId>0efee4d3-84ec-41e6-8746-93ca12684f61</xr:ObjectId>
 			</xr:ContainedObject>
 			<xr:ContainedObject>
 				<xr:ClassId>e68182ea-4237-4383-967f-90c1e3370bc7</xr:ClassId>
-				<xr:ObjectId>5b3b5d8a-ed51-49aa-9968-057387e0b67c</xr:ObjectId>
+				<xr:ObjectId>97839154-c22e-446f-a659-7ca84fffc6c2</xr:ObjectId>
 			</xr:ContainedObject>
 			<xr:ContainedObject>
 				<xr:ClassId>fb282519-d103-4dd3-bc12-cb271d631dfc</xr:ClassId>
-				<xr:ObjectId>b7046ef9-6410-4a4c-9a70-906e39b0a5df</xr:ObjectId>
+				<xr:ObjectId>7a1331b7-de33-45e5-abb7-115e2716d556</xr:ObjectId>
 			</xr:ContainedObject>
 		</InternalInfo>
 		<Properties>
-			<Name>Конфигурация</Name>
-			<Synonym/>
-			<Comment/>
+			<Name>УчетГостинницы</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учет гостинницы</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment>Автоматизация учета гостиницы</Comment>
 			<NamePrefix/>
-			<ConfigurationExtensionCompatibilityMode>Version8_3_27</ConfigurationExtensionCompatibilityMode>
+			<ConfigurationExtensionCompatibilityMode>Version8_5_1</ConfigurationExtensionCompatibilityMode>
 			<DefaultRunMode>ManagedApplication</DefaultRunMode>
 			<UsePurposes>
 				<v8:Value xsi:type="app:ApplicationUsePurpose">PlatformApplication</v8:Value>
@@ -67,6 +72,14 @@
 			<DefaultDataHistoryVersionDataForm/>
 			<DefaultDataHistoryVersionDifferencesForm/>
 			<DefaultCollaborationSystemUsersChoiceForm/>
+			<AuxiliaryReportForm/>
+			<AuxiliaryReportVariantForm/>
+			<AuxiliaryReportSettingsForm/>
+			<AuxiliaryDynamicListSettingsForm/>
+			<AuxiliaryDataHistoryChangeHistoryForm/>
+			<AuxiliaryDataHistoryVersionDataForm/>
+			<AuxiliaryDataHistoryVersionDifferencesForm/>
+			<AuxiliaryCollaborationSystemUsersChoiceForm/>
 			<RequiredMobileApplicationPermissions/>
 			<UsedMobileApplicationFunctionalities>
 				<app:functionality>
@@ -225,8 +238,13 @@
 			<StandaloneConfigurationRestrictionRoles/>
 			<MobileApplicationURLs/>
 			<AllowedIncomingShareRequestTypes/>
+			<MainClientApplicationWindowInterfaceVariant>NavigationLeft</MainClientApplicationWindowInterfaceVariant>
+			<ClientApplicationTheme>Auto</ClientApplicationTheme>
 			<MainClientApplicationWindowMode>Normal</MainClientApplicationWindowMode>
+			<ClientApplicationWindowsOpenVariant>OpenDataInDialogs</ClientApplicationWindowsOpenVariant>
 			<DefaultInterface/>
+			<Caption/>
+			<ShortCaption/>
 			<DefaultStyle/>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation/>
@@ -239,26 +257,25 @@
 			<ModalityUseMode>DontUse</ModalityUseMode>
 			<SynchronousPlatformExtensionAndAddInCallUseMode>DontUse</SynchronousPlatformExtensionAndAddInCallUseMode>
 			<InterfaceCompatibilityMode>Taxi</InterfaceCompatibilityMode>
+			<Version85InterfaceMigrationMode>DontUse</Version85InterfaceMigrationMode>
 			<DatabaseTablespacesUseMode>DontUse</DatabaseTablespacesUseMode>
-			<CompatibilityMode>Version8_3_27</CompatibilityMode>
+			<CompatibilityMode>Version8_5_1</CompatibilityMode>
 			<DefaultConstantsForm/>
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
-			<Subsystem>БронированиеНомеров</Subsystem>
-			<Role>Администратор</Role>
-			<Role>Кассир</Role>
-			<Role>ОбслуживающийПерсонал</Role>
-			<Role>Портье</Role>
-			<Role>Управляющий</Role>
-			<Catalog>НомернойФонд</Catalog>
-			<Catalog>ПомещениеОтеля</Catalog>
-			<Catalog>Сотрудники</Catalog>
+			<Subsystem>АрендаПомещений</Subsystem>
+			<Subsystem>УслугиОтеля</Subsystem>
+			<Subsystem>Отчеты</Subsystem>
+			<Catalog>Помещения</Catalog>
+			<Catalog>Гости</Catalog>
 			<Catalog>Услуги</Catalog>
-			<Enum>ТипНомера</Enum>
-			<Enum>ЕдиницаИзмеренияУслуг</Enum>
-			<InformationRegister>РасписаниеДоступностиПомещений</InformationRegister>
-			<InformationRegister>СтоимостьНомеров</InformationRegister>
+			<Document>АрендаПомещений</Document>
+			<Document>ОказаниеУслуг</Document>
+			<Enum>СпособыОплаты</Enum>
+			<Report>ОтчетОПродажах</Report>
+			<InformationRegister>ЗанятостьПомещений</InformationRegister>
+			<AccumulationRegister>ПродажиУслуг</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

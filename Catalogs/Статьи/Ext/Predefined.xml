@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="1fd76016-9e92-48e0-998b-55f3dd21ea9f">
+		<Name>ВыручкаОтПродажи</Name>
+		<Code>000000001</Code>
+		<Description>Выручка от продажи</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="62c45f0a-72f0-41a5-9c4d-f16b74a0f941">
+		<Name>РасходыНаОплатуТруда</Name>
+		<Code>000000002</Code>
+		<Description>Расходы на оплату труда</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="c29b7fb6-f15f-4e0a-8cdf-789ac88db2b2">
+		<Name>РасходыНаУслугиБанка</Name>
+		<Code>000000003</Code>
+		<Description>Расходы на услуги банка</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

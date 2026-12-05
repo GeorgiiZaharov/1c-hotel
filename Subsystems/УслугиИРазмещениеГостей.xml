@@ -19,6 +19,14 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.РазмещениеГостей</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ОплатаПроживания</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.УслугиОтеля</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АрендаПомещений</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.АрендаПомещений</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ВзаиморасчетыПоБроням</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ДоходыРасходы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Статьи</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.НачислениеЗарплаты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ПродажаУслуг</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">666f5525-87fe-4449-b999-3e69287d667a</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

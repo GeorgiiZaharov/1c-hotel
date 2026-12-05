@@ -259,21 +259,31 @@
 			<Catalog>Сотрудники</Catalog>
 			<Catalog>Услуги</Catalog>
 			<Catalog>Гости</Catalog>
+			<Catalog>Статьи</Catalog>
 			<Document>БронированиеНомера</Document>
 			<Document>ОтменаБрони</Document>
 			<Document>РазмещениеГостей</Document>
 			<Document>ОплатаПроживания</Document>
 			<Document>УслугиОтеля</Document>
+			<Document>АрендаПомещений</Document>
+			<Document>НачислениеЗарплаты</Document>
 			<Enum>ТипНомера</Enum>
 			<Enum>ЕдиницаИзмеренияУслуг</Enum>
 			<Enum>СтатусБронирования</Enum>
 			<Enum>ВидДокумента</Enum>
 			<Enum>СпособыОплаты</Enum>
+			<Enum>ВидДвижения</Enum>
+			<Enum>ВидыСтатьи</Enum>
 			<Report>ОтчетПоЗабронированнымНомерам</Report>
+			<Report>ПродажаУслуг</Report>
 			<InformationRegister>РасписаниеДоступностиПомещений</InformationRegister>
 			<InformationRegister>СтоимостьНомеров</InformationRegister>
 			<InformationRegister>БронированиеНомеров</InformationRegister>
 			<InformationRegister>СтоимостьУслуг</InformationRegister>
+			<InformationRegister>АрендаПомещений</InformationRegister>
+			<AccumulationRegister>ВзаиморасчетыПоБроням</AccumulationRegister>
+			<AccumulationRegister>ДоходыРасходы</AccumulationRegister>
+			<AccumulationRegister>ЗадолженностьПоУслугам</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

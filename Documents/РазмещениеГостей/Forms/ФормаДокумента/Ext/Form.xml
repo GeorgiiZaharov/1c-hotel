@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаВыселить" id="71">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Выселить</CommandName>
+				<ExtendedTooltip name="ФормаВыселитьРасширеннаяПодсказка" id="72"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<UsualGroup name="Строка0" id="63">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Строка0</v8:content>
+				</v8:item>
+			</Title>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Строка0РасширеннаяПодсказка" id="64"/>
+			<ChildItems>
+				<InputField name="Бронь" id="7">
+					<DataPath>Объект.Бронь</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="БроньКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="БроньРасширеннаяПодсказка" id="9"/>
+					<Events>
+						<Event name="OnChange">БроньПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ОсновнойГость" id="19">
+					<DataPath>Объект.ОсновнойГость</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОсновнойГостьКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="ОсновнойГостьРасширеннаяПодсказка" id="21"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Строка1" id="61">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Строка1</v8:content>
+				</v8:item>
+			</Title>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Строка1РасширеннаяПодсказка" id="62"/>
+			<ChildItems>
+				<InputField name="ДатаЗаезда" id="10">
+					<DataPath>Объект.ДатаЗаезда</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаЗаездаКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ДатаЗаездаРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="ДатаВыезда" id="13">
+					<DataPath>Объект.ДатаВыезда</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаВыездаКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ДатаВыездаРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="ДатаВыездаФакт" id="16">
+					<DataPath>Объект.ДатаВыездаФакт</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаВыездаФактКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ДатаВыездаФактРасширеннаяПодсказка" id="18"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Строка3" id="65">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Строка3</v8:content>
+				</v8:item>
+			</Title>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Строка3РасширеннаяПодсказка" id="66"/>
+			<ChildItems>
+				<InputField name="Цена" id="22">
+					<DataPath>Объект.Цена</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЦенаКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ЦенаРасширеннаяПодсказка" id="24"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="СписокГостей" id="28">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.СписокГостей</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СписокГостейКонтекстноеМеню" id="29"/>
+			<AutoCommandBar name="СписокГостейКоманднаяПанель" id="30"/>
+			<ExtendedTooltip name="СписокГостейРасширеннаяПодсказка" id="31"/>
+			<SearchStringAddition name="СписокГостейСтрокаПоиска" id="32">
+				<AdditionSource>
+					<Item>СписокГостей</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокГостейСтрокаПоискаКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="СписокГостейСтрокаПоискаРасширеннаяПодсказка" id="34"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокГостейСостояниеПросмотра" id="35">
+				<AdditionSource>
+					<Item>СписокГостей</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокГостейСостояниеПросмотраКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="СписокГостейСостояниеПросмотраРасширеннаяПодсказка" id="37"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокГостейУправлениеПоиском" id="38">
+				<AdditionSource>
+					<Item>СписокГостей</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокГостейУправлениеПоискомКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="СписокГостейУправлениеПоискомРасширеннаяПодсказка" id="40"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="СписокГостейНомерСтроки" id="41">
+					<DataPath>Объект.СписокГостей.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокГостейНомерСтрокиКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="СписокГостейНомерСтрокиРасширеннаяПодсказка" id="43"/>
+				</LabelField>
+				<InputField name="СписокГостейГость" id="44">
+					<DataPath>Объект.СписокГостей.Гость</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокГостейГостьКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="СписокГостейГостьРасширеннаяПодсказка" id="46"/>
+					<Events>
+						<Event name="OnChange">СписокГостейГостьПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="СписокГостейВидДокумента" id="47">
+					<DataPath>Объект.СписокГостей.ВидДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокГостейВидДокументаКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="СписокГостейВидДокументаРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="СписокГостейСерияНомер" id="50">
+					<DataPath>Объект.СписокГостей.СерияНомер</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокГостейСерияНомерКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="СписокГостейСерияНомерРасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<InputField name="СписокГостейДатаВыдачи" id="53">
+					<DataPath>Объект.СписокГостей.ДатаВыдачи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокГостейДатаВыдачиКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="СписокГостейДатаВыдачиРасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<InputField name="СписокГостейКемВыдан" id="56">
+					<DataPath>Объект.СписокГостей.КемВыдан</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокГостейКемВыданКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="СписокГостейКемВыданРасширеннаяПодсказка" id="58"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РазмещениеГостей</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.Number</Field>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Выселить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выселить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Выселить</Action>
+		</Command>
+	</Commands>
+</Form>

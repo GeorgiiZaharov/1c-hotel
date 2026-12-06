@@ -1,21 +1,11 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema"
-	xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common"
-	xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core"
-	xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings"
-	xmlns:v8="http://v8.1c.ru/8.1/data/core"
-	xmlns:v8ui="http://v8.1c.ru/8.1/data/ui"
-	xmlns:xs="http://www.w3.org/2001/XMLSchema"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<dataSource>
 		<name>ИсточникДанных1</name>
 		<dataSourceType>Local</dataSourceType>
 	</dataSource>
-
 	<dataSet xsi:type="DataSetQuery">
 		<name>НаборДанных1</name>
-
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Гость</dataPath>
 			<field>Гость</field>
@@ -23,7 +13,6 @@
 				<dcscom:dimension>true</dcscom:dimension>
 			</role>
 		</field>
-
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Услуга</dataPath>
 			<field>Услуга</field>
@@ -31,7 +20,6 @@
 				<dcscom:dimension>true</dcscom:dimension>
 			</role>
 		</field>
-
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Продано</dataPath>
 			<field>Продано</field>
@@ -42,7 +30,6 @@
 				</v8:item>
 			</title>
 		</field>
-
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Оплачено</dataPath>
 			<field>Оплачено</field>
@@ -53,7 +40,6 @@
 				</v8:item>
 			</title>
 		</field>
-
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Долг</dataPath>
 			<field>Долг</field>
@@ -64,9 +50,7 @@
 				</v8:item>
 			</title>
 		</field>
-
 		<dataSource>ИсточникДанных1</dataSource>
-
 		<query>ВЫБРАТЬ
     Данные.Гость КАК Гость,
     Данные.Услуга КАК Услуга,
@@ -111,7 +95,6 @@
     ПО Данные.Гость = Оплаты.Гость
         И Данные.Услуга = Оплаты.Услуга</query>
 	</dataSet>
-
 	<parameter>
 		<name>НачалоПериода</name>
 		<title xsi:type="v8:LocalStringType">
@@ -129,7 +112,6 @@
 		<value xsi:nil="true"/>
 		<useRestriction>false</useRestriction>
 	</parameter>
-
 	<parameter>
 		<name>Оплачено</name>
 		<title xsi:type="v8:LocalStringType">
@@ -144,7 +126,6 @@
 		<value xsi:type="dcscor:DesignTimeValue">Перечисление.ВидДвижения.Оплата</value>
 		<useRestriction>true</useRestriction>
 	</parameter>
-
 	<parameter>
 		<name>КонецПериода</name>
 		<title xsi:type="v8:LocalStringType">
@@ -162,7 +143,6 @@
 		<value xsi:nil="true"/>
 		<useRestriction>false</useRestriction>
 	</parameter>
-
 	<parameter>
 		<name>Продано</name>
 		<title xsi:type="v8:LocalStringType">
@@ -177,16 +157,10 @@
 		<value xsi:type="dcscor:DesignTimeValue">Перечисление.ВидДвижения.Продажа</value>
 		<useRestriction>true</useRestriction>
 	</parameter>
-
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
 		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
-
-		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style"
-			xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system"
-			xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web"
-			xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
-
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
 			<dcsset:selection>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>Гость</dcsset:field>
@@ -204,7 +178,6 @@
 					<dcsset:field>Долг</dcsset:field>
 				</dcsset:item>
 			</dcsset:selection>
-
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:use>false</dcscor:use>
@@ -212,7 +185,6 @@
 					<dcscor:value xsi:nil="true"/>
 					<dcsset:userSettingID>529a14a6-7375-497c-8a0a-8dc01fe08689</dcsset:userSettingID>
 				</dcscor:item>
-
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>КонецПериода</dcscor:parameter>
@@ -220,7 +192,6 @@
 					<dcsset:userSettingID>3cb6d6bc-7431-4ebb-bea5-58ed765b8106</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
-
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">
 				<dcsset:order>
 					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
@@ -229,8 +200,6 @@
 					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 				</dcsset:selection>
 			</dcsset:item>
-
 		</dcsset:settings>
 	</settingsVariant>
-
 </DataCompositionSchema>

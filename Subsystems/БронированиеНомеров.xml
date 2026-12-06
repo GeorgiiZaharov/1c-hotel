@@ -29,6 +29,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ОтчетПоЗабронированнымНомерам</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ОплатаПроживания</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.СезонныеАкции</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Гости</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

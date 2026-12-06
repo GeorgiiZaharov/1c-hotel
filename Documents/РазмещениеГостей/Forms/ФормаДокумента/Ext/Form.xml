@@ -5,6 +5,11 @@
 	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
+			<Button name="ФормаПечать" id="73">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Печать</CommandName>
+				<ExtendedTooltip name="ФормаПечатьРасширеннаяПодсказка" id="74"/>
+			</Button>
 			<Button name="ФормаВыселить" id="71">
 				<Type>CommandBarButton</Type>
 				<CommandName>Form.Command.Выселить</CommandName>
@@ -211,6 +216,7 @@
 					<v8:content>Печать</v8:content>
 				</v8:item>
 			</ToolTip>
+			<Action>ПечатьФормыРегистрации</Action>
 		</Command>
 	</Commands>
 	<CommandInterface>

@@ -717,29 +717,6 @@
 				</ChildObjects>
 			</TabularSection>
 			<Template>ФормаРегистрацииГостей</Template>
-			<Command uuid="d7b27a4a-f399-4d4a-b7ec-07456283df1c">
-				<Properties>
-					<Name>ФормаРегистрацииГостей</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Форма регистрации гостей</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-					<Group>FormCommandBarImportant</Group>
-					<CommandParameterType>
-						<v8:TypeId>94b13f8c-e70e-4dc8-abbe-e1001a17691f</v8:TypeId>
-					</CommandParameterType>
-					<ParameterUseMode>Single</ParameterUseMode>
-					<ModifiesData>false</ModifiesData>
-					<Representation>Auto</Representation>
-					<ToolTip/>
-					<Picture/>
-					<Shortcut/>
-					<OnMainServerUnavalableBehavior>Auto</OnMainServerUnavalableBehavior>
-				</Properties>
-			</Command>
 		</ChildObjects>
 	</Document>
 </MetaDataObject>

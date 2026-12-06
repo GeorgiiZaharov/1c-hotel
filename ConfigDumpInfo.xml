@@ -17,11 +17,7 @@
 			<Metadata name="AccumulationRegister.ЗадолженностьПоУслугам.Dimension.Гость" id="e004d20b-dc22-44b7-b94c-dd183cb8dc19"/>
 			<Metadata name="AccumulationRegister.ЗадолженностьПоУслугам.Resource.Сумма" id="f5cb8196-60f3-4af0-aeb5-ca2090656c15"/>
 		</Metadata>
-<<<<<<< Updated upstream
-		<Metadata name="Catalog.Гости" id="2d89a955-8c1b-4303-9dec-289c431db56b" configVersion="33c14511cfed4b4caa3ea88782dd8c3c00000000">
-=======
 		<Metadata name="Catalog.Гости" id="2d89a955-8c1b-4303-9dec-289c431db56b" configVersion="8d980efc1bfce147860d69f7b1e62f7300000000">
->>>>>>> Stashed changes
 			<Metadata name="Catalog.Гости.Attribute.СерияНомер" id="2ffd2337-8a0c-4838-b6c4-4b5fa94bfd78"/>
 			<Metadata name="Catalog.Гости.Attribute.Имя" id="6f68ef0a-54ff-493f-b7b4-25f81be94880"/>
 			<Metadata name="Catalog.Гости.Attribute.Отчество" id="900707d9-ee85-45fc-8c55-31c84ef82998"/>

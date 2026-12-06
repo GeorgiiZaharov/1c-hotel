@@ -1,23 +1,27 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
-		<Metadata name="AccumulationRegister.ВзаиморасчетыПоБроням" id="56bd8730-732c-48cf-b939-3d5063a628a5" configVersion="7cb6a8ee09046044879d3f711bc7503700000000">
+		<Metadata name="AccumulationRegister.ВзаиморасчетыПоБроням" id="56bd8730-732c-48cf-b939-3d5063a628a5" configVersion="d12a8e33322ca24592a2abfe1dcb40fb00000000">
 			<Metadata name="AccumulationRegister.ВзаиморасчетыПоБроням.Dimension.Бронь" id="1f13dbd6-ff49-48b7-aa87-d3d7681c1720"/>
 			<Metadata name="AccumulationRegister.ВзаиморасчетыПоБроням.Dimension.Вид" id="6c840a7c-057f-4fd3-943f-e913c1d650b0"/>
 			<Metadata name="AccumulationRegister.ВзаиморасчетыПоБроням.Dimension.Гость" id="775c6f06-6bc3-4033-b97c-5f18ad5787eb"/>
 			<Metadata name="AccumulationRegister.ВзаиморасчетыПоБроням.Resource.Сумма" id="b8fc3141-7be1-42c2-b542-d70e47978b2d"/>
 		</Metadata>
-		<Metadata name="AccumulationRegister.ДоходыРасходы" id="7eeeb91c-50b3-45cb-abba-39ad45441988" configVersion="da336e40d9786c488fa90f68169cd06800000000">
+		<Metadata name="AccumulationRegister.ДоходыРасходы" id="7eeeb91c-50b3-45cb-abba-39ad45441988" configVersion="b6c22af8237e2c4f88a412ef35fe5c9d00000000">
 			<Metadata name="AccumulationRegister.ДоходыРасходы.Resource.Сумма" id="05ec0a65-e118-43b0-8095-ba3e43ff70b6"/>
 			<Metadata name="AccumulationRegister.ДоходыРасходы.Dimension.ТипСтатьи" id="86403270-6e7c-4f9c-932b-40526c007fe2"/>
 		</Metadata>
-		<Metadata name="AccumulationRegister.ЗадолженностьПоУслугам" id="daa3bb01-af67-472c-a60a-954a7ecf369e" configVersion="6c2500205daba84a885e598e71a1997600000000">
+		<Metadata name="AccumulationRegister.ЗадолженностьПоУслугам" id="daa3bb01-af67-472c-a60a-954a7ecf369e" configVersion="cf39d3eb5f031a45bf2cf6322659278a00000000">
 			<Metadata name="AccumulationRegister.ЗадолженностьПоУслугам.Dimension.Услуга" id="24011f8a-3ce9-4bdf-87eb-1ebe1e0041c4"/>
 			<Metadata name="AccumulationRegister.ЗадолженностьПоУслугам.Dimension.Вид" id="cf4af186-4e7f-4e64-b7a2-a9d0f858dff5"/>
 			<Metadata name="AccumulationRegister.ЗадолженностьПоУслугам.Dimension.Гость" id="e004d20b-dc22-44b7-b94c-dd183cb8dc19"/>
 			<Metadata name="AccumulationRegister.ЗадолженностьПоУслугам.Resource.Сумма" id="f5cb8196-60f3-4af0-aeb5-ca2090656c15"/>
 		</Metadata>
+<<<<<<< Updated upstream
 		<Metadata name="Catalog.Гости" id="2d89a955-8c1b-4303-9dec-289c431db56b" configVersion="33c14511cfed4b4caa3ea88782dd8c3c00000000">
+=======
+		<Metadata name="Catalog.Гости" id="2d89a955-8c1b-4303-9dec-289c431db56b" configVersion="8d980efc1bfce147860d69f7b1e62f7300000000">
+>>>>>>> Stashed changes
 			<Metadata name="Catalog.Гости.Attribute.СерияНомер" id="2ffd2337-8a0c-4838-b6c4-4b5fa94bfd78"/>
 			<Metadata name="Catalog.Гости.Attribute.Имя" id="6f68ef0a-54ff-493f-b7b4-25f81be94880"/>
 			<Metadata name="Catalog.Гости.Attribute.Отчество" id="900707d9-ee85-45fc-8c55-31c84ef82998"/>
@@ -27,9 +31,9 @@
 			<Metadata name="Catalog.Гости.Attribute.Телефон" id="e4e7396c-083a-4cf2-be7a-aa7dbc76e09c"/>
 			<Metadata name="Catalog.Гости.Attribute.КемВыдан" id="e826aed3-9f6a-47b4-bd6d-99e9e2165802"/>
 		</Metadata>
-		<Metadata name="Catalog.Гости.Form.ФормаЭлемента" id="5fe039eb-19bd-4c8f-b8e3-51643b972632" configVersion="18d6e2c154e86b45abeb5c440115d57c00000000"/>
-		<Metadata name="Catalog.Гости.Form.ФормаЭлемента.Form" id="5fe039eb-19bd-4c8f-b8e3-51643b972632.0" configVersion="2ace99648e74e24c807326e7617c1f7600000000"/>
-		<Metadata name="Catalog.НомернойФонд" id="976f5ba1-9f44-490d-beac-aeb8c97c8033" configVersion="d6b7bbfa6db0f84d8893746a89112c7c00000000">
+		<Metadata name="Catalog.Гости.Form.ФормаЭлемента" id="5fe039eb-19bd-4c8f-b8e3-51643b972632" configVersion="6cb135fd707219429a7a08a21d329e5100000000"/>
+		<Metadata name="Catalog.Гости.Form.ФормаЭлемента.Form" id="5fe039eb-19bd-4c8f-b8e3-51643b972632.0" configVersion="ce4548cc50b4c44f8800274b99f1fabd00000000"/>
+		<Metadata name="Catalog.НомернойФонд" id="976f5ba1-9f44-490d-beac-aeb8c97c8033" configVersion="d2a505766a5701479c66aee6af14342f00000000">
 			<Metadata name="Catalog.НомернойФонд.Attribute.МаксимальноеКоличествоГостей" id="5ce71434-ba52-4e0a-a58b-6a5d7aa90ae7"/>
 			<Metadata name="Catalog.НомернойФонд.Attribute.Номер" id="90651943-00a4-41cb-97aa-305d8252fb49"/>
 			<Metadata name="Catalog.НомернойФонд.Attribute.Этаж" id="9c6b3230-49fa-4a35-a403-03182a17779a"/>
@@ -37,15 +41,15 @@
 			<Metadata name="Catalog.НомернойФонд.Attribute.Площадь" id="c8b9c521-3290-4daf-8649-7b1a4c89b151"/>
 			<Metadata name="Catalog.НомернойФонд.Attribute.КоличествоКомнат" id="e0b74bec-fe3c-4277-8e8a-caaf8e762483"/>
 		</Metadata>
-		<Metadata name="Catalog.НомернойФонд.Form.ФормаЭлемента" id="292e7b07-02ee-40be-b638-d424176c79ab" configVersion="4ada01f0e3c71c42a1d28352448562a500000000"/>
-		<Metadata name="Catalog.НомернойФонд.Form.ФормаЭлемента.Form" id="292e7b07-02ee-40be-b638-d424176c79ab.0" configVersion="82118ee7ea111744912575df2e3691f900000000"/>
-		<Metadata name="Catalog.НомернойФонд.ObjectModule" id="976f5ba1-9f44-490d-beac-aeb8c97c8033.0" configVersion="c4eb0ce5b9880a4eb0e542418698f49b00000000"/>
-		<Metadata name="Catalog.ПомещениеОтеля" id="525071a1-2978-4dd1-94a5-94498eb56288" configVersion="5de286c85e88e6459ebb5ed3586c502900000000">
+		<Metadata name="Catalog.НомернойФонд.Form.ФормаЭлемента" id="292e7b07-02ee-40be-b638-d424176c79ab" configVersion="e87d8d63d14d954daa8c1cbcf9d30a6f00000000"/>
+		<Metadata name="Catalog.НомернойФонд.Form.ФормаЭлемента.Form" id="292e7b07-02ee-40be-b638-d424176c79ab.0" configVersion="f0c9fd4335a6294881bd7ee765c9b47c00000000"/>
+		<Metadata name="Catalog.НомернойФонд.ObjectModule" id="976f5ba1-9f44-490d-beac-aeb8c97c8033.0" configVersion="a537f37691416840b1fde5d1559162a600000000"/>
+		<Metadata name="Catalog.ПомещениеОтеля" id="525071a1-2978-4dd1-94a5-94498eb56288" configVersion="295dfc9cf481534e9e99443999b6dd8800000000">
 			<Metadata name="Catalog.ПомещениеОтеля.Attribute.Вместимость" id="77e9280e-ee0f-47f7-8262-5d45263affd8"/>
 		</Metadata>
-		<Metadata name="Catalog.ПомещениеОтеля.Form.ФормаЭлемента" id="bcdea45e-f018-4446-b0dd-1ea2797a25cb" configVersion="dc4fc02721e1c84196e78d49418d097900000000"/>
-		<Metadata name="Catalog.ПомещениеОтеля.Form.ФормаЭлемента.Form" id="bcdea45e-f018-4446-b0dd-1ea2797a25cb.0" configVersion="a792c7f61b24454a87620ddd1213f6de00000000"/>
-		<Metadata name="Catalog.Сотрудники" id="c61f4b56-7575-4668-8dd6-7bd8d0b75b85" configVersion="e9ef330e6ab3b149a0c9fa02854a646000000000">
+		<Metadata name="Catalog.ПомещениеОтеля.Form.ФормаЭлемента" id="bcdea45e-f018-4446-b0dd-1ea2797a25cb" configVersion="8e6df68e29e706428a70fd0e2944bb2a00000000"/>
+		<Metadata name="Catalog.ПомещениеОтеля.Form.ФормаЭлемента.Form" id="bcdea45e-f018-4446-b0dd-1ea2797a25cb.0" configVersion="17e4f1eaea54644eb3ef878d4f868ce900000000"/>
+		<Metadata name="Catalog.Сотрудники" id="c61f4b56-7575-4668-8dd6-7bd8d0b75b85" configVersion="34e57cc509a88945b0138e7d7539bdef00000000">
 			<Metadata name="Catalog.Сотрудники.Attribute.Телефон" id="98788c92-6aa4-4b05-89ba-ef4ab161e71a"/>
 			<Metadata name="Catalog.Сотрудники.Attribute.АдресПроживания" id="d5f9eec1-37c9-4595-b507-2cf647039cd1"/>
 			<Metadata name="Catalog.Сотрудники.Attribute.Фамилия" id="d84d4fd0-eb06-4e6a-ab24-b9a067141102"/>
@@ -53,33 +57,47 @@
 			<Metadata name="Catalog.Сотрудники.Attribute.ДатаРождения" id="ea03ac81-8ef3-439d-b487-f908df05df43"/>
 			<Metadata name="Catalog.Сотрудники.Attribute.Отчество" id="fe02bbff-cf5b-49a4-baa0-4c5a16803175"/>
 		</Metadata>
-		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента" id="3a703bab-b28e-4be3-8290-af69bcfa8c90" configVersion="9b66d62abd21ac43b43c9f82d342bd5500000000"/>
-		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента.Form" id="3a703bab-b28e-4be3-8290-af69bcfa8c90.0" configVersion="1799e900f7de474e8a083ebce10765f400000000"/>
-		<Metadata name="Catalog.Сотрудники.ObjectModule" id="c61f4b56-7575-4668-8dd6-7bd8d0b75b85.0" configVersion="e6d3cbedd23eab4ea595c7682a4e83e200000000"/>
-		<Metadata name="Catalog.Статьи" id="dd426c84-0b54-41e2-9057-32361d51248f" configVersion="da5099c9e0aa644ea790aeccafb957de00000000">
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента" id="3a703bab-b28e-4be3-8290-af69bcfa8c90" configVersion="b08a9b3ebe2ad448965009ebeed4640800000000"/>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента.Form" id="3a703bab-b28e-4be3-8290-af69bcfa8c90.0" configVersion="742936f5dc209346a5c3f683d268345000000000"/>
+		<Metadata name="Catalog.Сотрудники.ObjectModule" id="c61f4b56-7575-4668-8dd6-7bd8d0b75b85.0" configVersion="6b6eebda265da24d8c2863f11bb40b2000000000"/>
+		<Metadata name="Catalog.Статьи" id="dd426c84-0b54-41e2-9057-32361d51248f" configVersion="696f2ed044596a4993e648118d25fe6a00000000">
 			<Metadata name="Catalog.Статьи.Attribute.ВидСтатьи" id="1d6b6e20-460e-4a44-9471-c88f20e77c3b"/>
 		</Metadata>
+<<<<<<< Updated upstream
 		<Metadata name="Catalog.Статьи.Predefined" id="dd426c84-0b54-41e2-9057-32361d51248f.1c" configVersion="30dd9c9bf0cb6448b25192ae44f6d25b00000000"/>
 		<Metadata name="Catalog.Услуги" id="a46dab61-e0b5-4c71-8455-2bd7ab452f9e" configVersion="2046601b2c726648bb3b3714bf17671000000000">
+=======
+		<Metadata name="Catalog.Статьи.Predefined" id="dd426c84-0b54-41e2-9057-32361d51248f.1c" configVersion="f156e1349a9fe044b1b271c4055c162200000000"/>
+		<Metadata name="Catalog.Услуги" id="a46dab61-e0b5-4c71-8455-2bd7ab452f9e" configVersion="1813b6dd858b06408fd609bdd8a1546200000000">
+>>>>>>> Stashed changes
 			<Metadata name="Catalog.Услуги.Attribute.ЕдиницаИзмерения" id="1f660833-df4d-437a-a66d-5f6b76cca7d5"/>
 			<Metadata name="Catalog.Услуги.Attribute.Помещение" id="4fc325fd-77e6-4789-979f-305662835170"/>
 			<Metadata name="Catalog.Услуги.Attribute.Описание" id="687d5295-e6ad-4ac9-aee4-3e28e64045bc"/>
 			<Metadata name="Catalog.Услуги.Attribute.НазваниеУслуги" id="6e77eeda-3cb1-4265-8ccc-1bf6acc15881"/>
 		</Metadata>
+<<<<<<< Updated upstream
 		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента" id="fadb56a4-0602-43cc-95a6-97f5897a9a89" configVersion="ddd5347021c9904e94aa692bf440633c00000000"/>
 		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента.Form" id="fadb56a4-0602-43cc-95a6-97f5897a9a89.0" configVersion="9c6eef5a069d21428a46f1ff5707496100000000"/>
 		<Metadata name="CommonModule.АвтоматическоеСнятиеБрони" id="4a5f3e65-ca53-4bfd-b5e6-3a2dc17e3be6" configVersion="c89d0a8b8a944b43b097b757b3b7485f00000000"/>
 		<Metadata name="CommonModule.АвтоматическоеСнятиеБрони.Module" id="4a5f3e65-ca53-4bfd-b5e6-3a2dc17e3be6.0" configVersion="e218243a15b0454e995b4ae1d9a1314500000000"/>
 		<Metadata name="Configuration.Конфигурация" id="007e2479-9bb3-4dbc-a2c3-2e33e0b02c1b" configVersion="22f17543bb9a344c9478ee8ea2ebd7e800000000"/>
 		<Metadata name="Document.АрендаПомещений" id="8b087b37-30a7-4f61-8a50-34e796315ca0" configVersion="2964214db57a9f40aabd22f3be2d8c9500000000">
+=======
+		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента" id="fadb56a4-0602-43cc-95a6-97f5897a9a89" configVersion="c76938e094360944801bca4e7842b3a600000000"/>
+		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента.Form" id="fadb56a4-0602-43cc-95a6-97f5897a9a89.0" configVersion="7fdd6fdc53aa404a84272602ee1ba24000000000"/>
+		<Metadata name="CommonModule.АвтоматическоеСнятиеБрони" id="4a5f3e65-ca53-4bfd-b5e6-3a2dc17e3be6" configVersion="61a016eba104e04eae91f98356ee121000000000"/>
+		<Metadata name="CommonModule.АвтоматическоеСнятиеБрони.Module" id="4a5f3e65-ca53-4bfd-b5e6-3a2dc17e3be6.0" configVersion="165f61192b8b834d910b877215df46c400000000"/>
+		<Metadata name="Configuration.Конфигурация" id="007e2479-9bb3-4dbc-a2c3-2e33e0b02c1b" configVersion="498b363ccc815d44be2929cd19f44caf00000000"/>
+		<Metadata name="Document.АрендаПомещений" id="8b087b37-30a7-4f61-8a50-34e796315ca0" configVersion="20b4425a2f5ab647b2b737e13c395b9400000000">
+>>>>>>> Stashed changes
 			<Metadata name="Document.АрендаПомещений.Attribute.ВремяНачала" id="011deef3-0b35-4931-b98b-a08e164894f2"/>
 			<Metadata name="Document.АрендаПомещений.Attribute.ВремяОкончания" id="1a7dfd20-b587-47f9-8421-9d72b402ad6b"/>
 			<Metadata name="Document.АрендаПомещений.Attribute.ДатаАренды" id="3ba1f825-d0d7-4b69-8127-d540a979fb17"/>
 			<Metadata name="Document.АрендаПомещений.Attribute.Помещение" id="5ee20047-71a5-4f99-b99b-d6aca4b59468"/>
 			<Metadata name="Document.АрендаПомещений.Attribute.Гость" id="73365540-e123-4442-a360-8541371f2f9c"/>
 		</Metadata>
-		<Metadata name="Document.АрендаПомещений.ObjectModule" id="8b087b37-30a7-4f61-8a50-34e796315ca0.0" configVersion="4f64f8a63c1b5f44899891e06b400b5c00000000"/>
-		<Metadata name="Document.БронированиеНомера" id="aac54e13-cfd2-4d13-9bdd-9dfaf1b16900" configVersion="399c4e973333ec4fa8f2309154d52b5f00000000">
+		<Metadata name="Document.АрендаПомещений.ObjectModule" id="8b087b37-30a7-4f61-8a50-34e796315ca0.0" configVersion="84a1d2d6b4af1d45933c21e4c0e18cea00000000"/>
+		<Metadata name="Document.БронированиеНомера" id="aac54e13-cfd2-4d13-9bdd-9dfaf1b16900" configVersion="f81995aa1c26c74989cd1f445385daf400000000">
 			<Metadata name="Document.БронированиеНомера.Attribute.ДатаЗаезда" id="20df8028-e20f-45d2-ab07-ddc7e2f61a98"/>
 			<Metadata name="Document.БронированиеНомера.TabularSection.Услуги.Attribute.Цена" id="2a8f9d13-755f-4a37-a47f-c6841dfeec02"/>
 			<Metadata name="Document.БронированиеНомера.TabularSection.Услуги.Attribute.Сумма" id="2f3e06b2-aa5f-48fd-a0e7-92a6151a5a7a"/>
@@ -93,16 +111,23 @@
 			<Metadata name="Document.БронированиеНомера.TabularSection.Услуги.Attribute.Услуга" id="d6a84036-9655-4e21-a657-63e8b6f9aad9"/>
 			<Metadata name="Document.БронированиеНомера.Attribute.БронируемыйНомер" id="da10ff1f-3703-4a02-a4d9-4093b89f8daa"/>
 		</Metadata>
+<<<<<<< Updated upstream
 		<Metadata name="Document.БронированиеНомера.Form.ФормаДокумента" id="1142ad42-6976-4013-a71c-e9bf5bc3cf7d" configVersion="69b89740b5a3c240979bc92caabfbca100000000"/>
 		<Metadata name="Document.БронированиеНомера.Form.ФормаДокумента.Form" id="1142ad42-6976-4013-a71c-e9bf5bc3cf7d.0" configVersion="1ab7fc86e1b8524689e06e25b788856f00000000"/>
 		<Metadata name="Document.БронированиеНомера.ObjectModule" id="aac54e13-cfd2-4d13-9bdd-9dfaf1b16900.0" configVersion="de7fd84c837d8740b58c17628fc51ac400000000"/>
 		<Metadata name="Document.НачислениеЗарплаты" id="971c31e8-3c0c-4864-9bf0-07d1740d1d52" configVersion="fd8c73715d5bfe449313501b8cb6ca3500000000">
+=======
+		<Metadata name="Document.БронированиеНомера.Form.ФормаДокумента" id="1142ad42-6976-4013-a71c-e9bf5bc3cf7d" configVersion="a80c7e0b16a1074f9b4ab479dfa6531a00000000"/>
+		<Metadata name="Document.БронированиеНомера.Form.ФормаДокумента.Form" id="1142ad42-6976-4013-a71c-e9bf5bc3cf7d.0" configVersion="ca1d2adc1108d44b8d841ab9a7c48e7500000000"/>
+		<Metadata name="Document.БронированиеНомера.ObjectModule" id="aac54e13-cfd2-4d13-9bdd-9dfaf1b16900.0" configVersion="a6513178d7162845b84d58e4a8ee636400000000"/>
+		<Metadata name="Document.НачислениеЗарплаты" id="971c31e8-3c0c-4864-9bf0-07d1740d1d52" configVersion="fb93698e707b9445b307474c5568c34300000000">
+>>>>>>> Stashed changes
 			<Metadata name="Document.НачислениеЗарплаты.TabularSection.Сотрудники.Attribute.Сотрудник" id="9ad6ca2f-3519-454f-9038-cc4253c3ae77"/>
 			<Metadata name="Document.НачислениеЗарплаты.TabularSection.Сотрудники" id="a0c554f9-84f0-4252-94d4-112ee4370fbe"/>
 			<Metadata name="Document.НачислениеЗарплаты.TabularSection.Сотрудники.Attribute.Сумма" id="d2c56aa2-a331-4c24-8ed8-6c8902ccaaba"/>
 		</Metadata>
-		<Metadata name="Document.НачислениеЗарплаты.ObjectModule" id="971c31e8-3c0c-4864-9bf0-07d1740d1d52.0" configVersion="18bea701cf53ae489da62168cca76a8000000000"/>
-		<Metadata name="Document.ОплатаПроживания" id="aa670911-8c85-4756-b756-c5881cf476e6" configVersion="e50cf977ed7f744f8976d8af9afc9aee00000000">
+		<Metadata name="Document.НачислениеЗарплаты.ObjectModule" id="971c31e8-3c0c-4864-9bf0-07d1740d1d52.0" configVersion="495371729df2114bbb3de9d923c8520e00000000"/>
+		<Metadata name="Document.ОплатаПроживания" id="aa670911-8c85-4756-b756-c5881cf476e6" configVersion="da61632e602ae1469b311afb76059efa00000000">
 			<Metadata name="Document.ОплатаПроживания.Attribute.СпособОплаты" id="5e93e2fb-f442-42b2-9c51-42120fb1ad53"/>
 			<Metadata name="Document.ОплатаПроживания.Attribute.Акция" id="5f62471c-71d4-4c2f-a7a2-244f8602e16b"/>
 			<Metadata name="Document.ОплатаПроживания.TabularSection.Услуги.Attribute.Услуга" id="6ea11ae9-b0a0-453e-8747-0181648ea336"/>
@@ -115,14 +140,14 @@
 			<Metadata name="Document.ОплатаПроживания.Attribute.Бронь" id="e866b667-58ab-486c-8537-218ddb62032e"/>
 			<Metadata name="Document.ОплатаПроживания.TabularSection.Услуги" id="ef2b9ad1-ba8c-44b0-8f08-b3714e1d6287"/>
 		</Metadata>
-		<Metadata name="Document.ОплатаПроживания.Form.ФормаОплатаПроживания" id="9fe92045-4a27-4759-a635-e06d966c4bcd" configVersion="cddbe6d57707c44397d396479480007100000000"/>
-		<Metadata name="Document.ОплатаПроживания.Form.ФормаОплатаПроживания.Form" id="9fe92045-4a27-4759-a635-e06d966c4bcd.0" configVersion="bf9f98fe42fa07479bb8bacbe8444e5b00000000"/>
-		<Metadata name="Document.ОплатаПроживания.ObjectModule" id="aa670911-8c85-4756-b756-c5881cf476e6.0" configVersion="6a2dbc2a571491439d3905c8c6bebe7400000000"/>
-		<Metadata name="Document.ОтменаБрони" id="35fe9a60-92fa-4782-bdbc-07c2af138edf" configVersion="771d2e8a48fc1647b60c0ff32bee4c9600000000">
+		<Metadata name="Document.ОплатаПроживания.Form.ФормаОплатаПроживания" id="9fe92045-4a27-4759-a635-e06d966c4bcd" configVersion="80c0802e0ea94f4f95634a624a5db9d100000000"/>
+		<Metadata name="Document.ОплатаПроживания.Form.ФормаОплатаПроживания.Form" id="9fe92045-4a27-4759-a635-e06d966c4bcd.0" configVersion="420ad93bbc8910488590a8949c6e586a00000000"/>
+		<Metadata name="Document.ОплатаПроживания.ObjectModule" id="aa670911-8c85-4756-b756-c5881cf476e6.0" configVersion="8103860ab2db104b98a5a57dbb43048000000000"/>
+		<Metadata name="Document.ОтменаБрони" id="35fe9a60-92fa-4782-bdbc-07c2af138edf" configVersion="0ae8f8a26d2b3243943ceb1ed3ffe81000000000">
 			<Metadata name="Document.ОтменаБрони.Attribute.Бронь" id="f6c20090-7b7d-4687-88d5-26402f47983d"/>
 		</Metadata>
-		<Metadata name="Document.ОтменаБрони.ObjectModule" id="35fe9a60-92fa-4782-bdbc-07c2af138edf.0" configVersion="73611065e46bca4eb39eaed7b2f3487e00000000"/>
-		<Metadata name="Document.РазмещениеГостей" id="207360f2-d4ac-42a2-9eb7-754664d71e74" configVersion="e7fe7681a3c6174fa03ff11925fc245600000000">
+		<Metadata name="Document.ОтменаБрони.ObjectModule" id="35fe9a60-92fa-4782-bdbc-07c2af138edf.0" configVersion="7b57c8a92c05b14ab3302e8e7579a5b500000000"/>
+		<Metadata name="Document.РазмещениеГостей" id="207360f2-d4ac-42a2-9eb7-754664d71e74" configVersion="472d9e207f112e49baeb1a3c958c9c4600000000">
 			<Metadata name="Document.РазмещениеГостей.Attribute.Цена" id="18314075-1ba1-4d0d-8cf5-7971fdd9bfc2"/>
 			<Metadata name="Document.РазмещениеГостей.TabularSection.СписокГостей.Attribute.Гость" id="21c6e759-385e-4bb8-8ca9-102d66e22a7e"/>
 			<Metadata name="Document.РазмещениеГостей.TabularSection.СписокГостей.Attribute.СерияНомер" id="592389fe-1f07-4abf-8437-39d9e64166b3"/>
@@ -137,14 +162,14 @@
 			<Metadata name="Document.РазмещениеГостей.TabularSection.СписокГостей" id="dfdb1aa0-030b-4e97-853b-4a440773be02"/>
 			<Metadata name="Document.РазмещениеГостей.Attribute.ОсновнойГость" id="fdcc9b51-eacb-4bfa-9bf9-7df4bda48c11"/>
 		</Metadata>
-		<Metadata name="Document.РазмещениеГостей.Command.ФормаРегистрацииГостей.CommandModule" id="d7b27a4a-f399-4d4a-b7ec-07456283df1c.2" configVersion="bf5c02bb737d9d42bf2fba6bb8696a8300000000"/>
-		<Metadata name="Document.РазмещениеГостей.Form.ФормаДокумента" id="64c80982-8904-406b-94f1-3024e11ccec1" configVersion="32c0d66fc246fe4abea9593e3f1a103100000000"/>
-		<Metadata name="Document.РазмещениеГостей.Form.ФормаДокумента.Form" id="64c80982-8904-406b-94f1-3024e11ccec1.0" configVersion="5a187bc718930a49a2edd8e916277f5600000000"/>
-		<Metadata name="Document.РазмещениеГостей.ManagerModule" id="207360f2-d4ac-42a2-9eb7-754664d71e74.2" configVersion="cf99d51006d00447b5a315c9baa6c65b00000000"/>
-		<Metadata name="Document.РазмещениеГостей.ObjectModule" id="207360f2-d4ac-42a2-9eb7-754664d71e74.0" configVersion="a33caf58bcd5c64f891a5ee728d67c4e00000000"/>
-		<Metadata name="Document.РазмещениеГостей.Template.ФормаРегистрацииГостей" id="13be5278-a11b-47cd-8516-92837ef33cbc" configVersion="51bffcc1286f3c4ea6c6f4a5d2f72b7c00000000"/>
-		<Metadata name="Document.РазмещениеГостей.Template.ФормаРегистрацииГостей.Template" id="13be5278-a11b-47cd-8516-92837ef33cbc.0" configVersion="280a88fdd1870845970e863fae337a2900000000"/>
-		<Metadata name="Document.СезонныеАкции" id="7a57c445-4220-46dd-8f4b-3aaf7c6e6b9d" configVersion="2da6c7b546eec241901249d5f652395e00000000">
+		<Metadata name="Document.РазмещениеГостей.Command.ФормаРегистрацииГостей.CommandModule" id="d7b27a4a-f399-4d4a-b7ec-07456283df1c.2" configVersion="3e5b298de3a0314db9a339d1d7accf2c00000000"/>
+		<Metadata name="Document.РазмещениеГостей.Form.ФормаДокумента" id="64c80982-8904-406b-94f1-3024e11ccec1" configVersion="95f929f8d26f3c4087312aa9b446509900000000"/>
+		<Metadata name="Document.РазмещениеГостей.Form.ФормаДокумента.Form" id="64c80982-8904-406b-94f1-3024e11ccec1.0" configVersion="75bc31e1e82f4c40aad8feb5290fd40c00000000"/>
+		<Metadata name="Document.РазмещениеГостей.ManagerModule" id="207360f2-d4ac-42a2-9eb7-754664d71e74.2" configVersion="ac12bcc9eee54c448db0dc3fc21b460f00000000"/>
+		<Metadata name="Document.РазмещениеГостей.ObjectModule" id="207360f2-d4ac-42a2-9eb7-754664d71e74.0" configVersion="7bc509af27e74c43863c21b8d012c83300000000"/>
+		<Metadata name="Document.РазмещениеГостей.Template.ФормаРегистрацииГостей" id="13be5278-a11b-47cd-8516-92837ef33cbc" configVersion="273c4486ba98a3429670c52c56d881db00000000"/>
+		<Metadata name="Document.РазмещениеГостей.Template.ФормаРегистрацииГостей.Template" id="13be5278-a11b-47cd-8516-92837ef33cbc.0" configVersion="59c6b40fa70f2c48b694506443555e2300000000"/>
+		<Metadata name="Document.СезонныеАкции" id="7a57c445-4220-46dd-8f4b-3aaf7c6e6b9d" configVersion="6c8c835ec61d024a981ef8650a38084b00000000">
 			<Metadata name="Document.СезонныеАкции.Attribute.ДатаОкончания" id="286956a1-c354-478c-b5df-d4a429273ebd"/>
 			<Metadata name="Document.СезонныеАкции.TabularSection.Услуги.Attribute.Значение" id="291f2143-883c-4ad2-b971-551d68b3db54"/>
 			<Metadata name="Document.СезонныеАкции.Attribute.ПроживаниеГостей" id="68db99e4-4455-4b3c-bf24-0c920e41420f"/>
@@ -156,7 +181,7 @@
 			<Metadata name="Document.СезонныеАкции.TabularSection.Услуги.Attribute.Услуга" id="9e86622d-ea6f-4add-b4b3-8f220bf1beb8"/>
 			<Metadata name="Document.СезонныеАкции.Attribute.ЗначениеСкидки" id="dea517ff-207d-4f17-a233-d5ff3f4eac92"/>
 		</Metadata>
-		<Metadata name="Document.УслугиОтеля" id="1be64b7d-3717-4b79-a85e-c63928432aa7" configVersion="2b9837971b17394ba184b53d86d41af500000000">
+		<Metadata name="Document.УслугиОтеля" id="1be64b7d-3717-4b79-a85e-c63928432aa7" configVersion="039ad8635710e54e81a3e96952a117e400000000">
 			<Metadata name="Document.УслугиОтеля.Attribute.Гость" id="4fb5f632-9e44-44f4-a685-9a8c776efb71"/>
 			<Metadata name="Document.УслугиОтеля.TabularSection.Услуги.Attribute.Бронь" id="5d538fc9-0300-40db-a311-40c0389e3611"/>
 			<Metadata name="Document.УслугиОтеля.TabularSection.Услуги.Attribute.Сумма" id="75f2ca72-8776-48ce-805a-d1b9345ade81"/>
@@ -165,55 +190,55 @@
 			<Metadata name="Document.УслугиОтеля.TabularSection.Услуги" id="c7852112-d005-4d03-9f38-4147f9019c20"/>
 			<Metadata name="Document.УслугиОтеля.TabularSection.Услуги.Attribute.Количество" id="da563486-b3d4-4dae-9654-446c62399b3c"/>
 		</Metadata>
-		<Metadata name="Document.УслугиОтеля.Form.ФормаДокумента" id="bb8ad548-949c-473d-ad2a-d966598f45af" configVersion="e2240df382e92a4a8d989aaf6970c39800000000"/>
-		<Metadata name="Document.УслугиОтеля.Form.ФормаДокумента.Form" id="bb8ad548-949c-473d-ad2a-d966598f45af.0" configVersion="1920ec6cfe018f469e52b5dec14b2bd000000000"/>
-		<Metadata name="Document.УслугиОтеля.ObjectModule" id="1be64b7d-3717-4b79-a85e-c63928432aa7.0" configVersion="c91fef33b8f20947818ea1bf8d33c85700000000"/>
-		<Metadata name="Enum.ВидДвижения" id="7f9ed1ce-6349-4bdc-b559-03ac060cce05" configVersion="290286451e3c2a4da628cc22c85885e300000000">
+		<Metadata name="Document.УслугиОтеля.Form.ФормаДокумента" id="bb8ad548-949c-473d-ad2a-d966598f45af" configVersion="7f3e33ff1060bf439386cfe8a46499db00000000"/>
+		<Metadata name="Document.УслугиОтеля.Form.ФормаДокумента.Form" id="bb8ad548-949c-473d-ad2a-d966598f45af.0" configVersion="9c04aa7d66934c42aef6048b5a670fde00000000"/>
+		<Metadata name="Document.УслугиОтеля.ObjectModule" id="1be64b7d-3717-4b79-a85e-c63928432aa7.0" configVersion="6265c6edffb57b4aa7245122c9090fb400000000"/>
+		<Metadata name="Enum.ВидДвижения" id="7f9ed1ce-6349-4bdc-b559-03ac060cce05" configVersion="228cd7784f917a498284c8b10d1b34d700000000">
 			<Metadata name="Enum.ВидДвижения.EnumValue.Оплата" id="58097e41-f238-42c5-93ea-76822716b825"/>
 			<Metadata name="Enum.ВидДвижения.EnumValue.Продажа" id="df06ae62-c3de-4620-8685-3bc55cef4410"/>
 		</Metadata>
-		<Metadata name="Enum.ВидДокумента" id="d6d6f3e4-b975-4e71-b2df-ce2fec835e6b" configVersion="1483518dc2cabe4880cb4edae7b42f5700000000">
+		<Metadata name="Enum.ВидДокумента" id="d6d6f3e4-b975-4e71-b2df-ce2fec835e6b" configVersion="5645535babe24e46a469cf40d3c2e1b600000000">
 			<Metadata name="Enum.ВидДокумента.EnumValue.ПаспортРФ" id="5fcb43d9-37ff-4233-9257-2b2bc5130ef0"/>
 			<Metadata name="Enum.ВидДокумента.EnumValue.ЗагранПаспорт" id="db0855a6-a6af-4747-bfb5-5c890c6a263e"/>
 		</Metadata>
-		<Metadata name="Enum.ВидыСтатьи" id="1bc3b5c5-35c2-468b-b842-0f402f2bfb34" configVersion="1a85d9b5afd8bf4eb513eb08dcde1ec100000000">
+		<Metadata name="Enum.ВидыСтатьи" id="1bc3b5c5-35c2-468b-b842-0f402f2bfb34" configVersion="04cbe839624f3c4fb6144a18d24c64b300000000">
 			<Metadata name="Enum.ВидыСтатьи.EnumValue.Расход" id="9cb8454b-a532-44f9-9af3-33f16b56b8ee"/>
 			<Metadata name="Enum.ВидыСтатьи.EnumValue.Доход" id="f6f8da8b-04d0-4ab2-9ca6-7470f80f4cee"/>
 		</Metadata>
-		<Metadata name="Enum.ЕдиницаИзмеренияУслуг" id="c698a200-a070-448e-b739-58ec8a3fcde2" configVersion="a68e24afa1b5b146baf091b821da325a00000000">
+		<Metadata name="Enum.ЕдиницаИзмеренияУслуг" id="c698a200-a070-448e-b739-58ec8a3fcde2" configVersion="1c27330aed636b46a58220fcd5da465000000000">
 			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.День" id="44383c7f-8eb7-49c1-bfd2-b001438e5558"/>
 			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.УсловнаяЕдиница" id="681a8a53-bcd4-48ec-a56b-6adefaa89438"/>
 			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.Сеанс" id="749e8dd2-6d43-4b6a-a47a-493fd5f06246"/>
 			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.Час" id="9ee07ec3-d010-4acd-a6a1-716a8ee7a79f"/>
 			<Metadata name="Enum.ЕдиницаИзмеренияУслуг.EnumValue.Абонимент" id="b1bb91cf-b19e-416b-b7a0-ed3e7bf6a790"/>
 		</Metadata>
-		<Metadata name="Enum.СпособыОплаты" id="619ca23f-1d40-461a-858a-be610c75ddbb" configVersion="f42e7d34914713458de0a6c62cc9c82900000000">
+		<Metadata name="Enum.СпособыОплаты" id="619ca23f-1d40-461a-858a-be610c75ddbb" configVersion="3ead8a6898f193498a9e0f904c18c52e00000000">
 			<Metadata name="Enum.СпособыОплаты.EnumValue.БанковскийПеревод" id="1747100b-6c86-4b23-b079-1f2efa3b540b"/>
 			<Metadata name="Enum.СпособыОплаты.EnumValue.Наличные" id="4d817206-7317-4a93-86c4-2f3b7b1f6488"/>
 			<Metadata name="Enum.СпособыОплаты.EnumValue.Карта" id="540f3f47-38d6-4ab8-8f37-b387e3aede7c"/>
 		</Metadata>
-		<Metadata name="Enum.СтатусБронирования" id="6717d357-7568-4aed-ae3f-a20cef71966b" configVersion="2e8aa85af6bc5640b7c12769b4c9e37400000000">
+		<Metadata name="Enum.СтатусБронирования" id="6717d357-7568-4aed-ae3f-a20cef71966b" configVersion="4a71de554fd3bf46afbf12265f6ce34000000000">
 			<Metadata name="Enum.СтатусБронирования.EnumValue.ОжидаетОплаты" id="4f3d29b9-01ed-4bf4-bc03-7074589d0a75"/>
 			<Metadata name="Enum.СтатусБронирования.EnumValue.Отменено" id="7b8ee653-e8eb-4635-906a-c610aaadb5af"/>
 			<Metadata name="Enum.СтатусБронирования.EnumValue.Оплачено" id="c4f2b8f7-573d-4933-ba37-27ef004468a7"/>
 		</Metadata>
-		<Metadata name="Enum.ТипНомера" id="cc606a57-a373-4bec-abce-d7a5b990d2e8" configVersion="e9568ac5c8bc054083630773f8c41c4c00000000">
+		<Metadata name="Enum.ТипНомера" id="cc606a57-a373-4bec-abce-d7a5b990d2e8" configVersion="6143ec9c61a2cb43837d48b2b56e7ac200000000">
 			<Metadata name="Enum.ТипНомера.EnumValue.Стандарт" id="03d87d64-facd-4c80-a47f-c225447fa607"/>
 			<Metadata name="Enum.ТипНомера.EnumValue.Люкс" id="63a73fbe-7b4e-412f-b946-23b3fa8ab03e"/>
 			<Metadata name="Enum.ТипНомера.EnumValue.Семейный" id="cba0a401-9c53-4bef-82bc-eb4fd9bc4a02"/>
 		</Metadata>
-		<Metadata name="Enum.ТипСкидки" id="6c916093-2b17-4c3b-a3bf-63d90d2c9838" configVersion="12c49012354c4449a8c1e8329cdfdd4100000000">
+		<Metadata name="Enum.ТипСкидки" id="6c916093-2b17-4c3b-a3bf-63d90d2c9838" configVersion="dc9314f8ec5bb84c97c89326d44f8b3c00000000">
 			<Metadata name="Enum.ТипСкидки.EnumValue.Процент" id="75b95dd7-f93a-44f8-bfbe-79c3f3104fd4"/>
 			<Metadata name="Enum.ТипСкидки.EnumValue.Сумма" id="9374553f-0e4c-4db1-8c55-4dfc6caa35a7"/>
 		</Metadata>
-		<Metadata name="InformationRegister.АрендаПомещений" id="729a18ea-d4ae-4e39-8b1e-d3769deafbe4" configVersion="6cb2ec670512f14db7dca45f52c7dbcb00000000">
+		<Metadata name="InformationRegister.АрендаПомещений" id="729a18ea-d4ae-4e39-8b1e-d3769deafbe4" configVersion="a59ae4242e3db547a811274ead5265a200000000">
 			<Metadata name="InformationRegister.АрендаПомещений.Dimension.ДатаАренды" id="6edbad43-97ec-4f7b-a35a-cae38670caf0"/>
 			<Metadata name="InformationRegister.АрендаПомещений.Dimension.Помещение" id="a374c8e8-615f-425f-aafd-790c29421a98"/>
 			<Metadata name="InformationRegister.АрендаПомещений.Attribute.Гость" id="ab3e6594-6edf-48e3-b916-ab58bb89bbfa"/>
 			<Metadata name="InformationRegister.АрендаПомещений.Resource.ВремяНачала" id="add7a2e6-fd7e-4494-8189-5aa840b2a5c9"/>
 			<Metadata name="InformationRegister.АрендаПомещений.Resource.ВремяОкончания" id="d91c7db3-7a1a-44ad-985f-94786460d41c"/>
 		</Metadata>
-		<Metadata name="InformationRegister.БронированиеНомеров" id="a06e1a60-e4c2-40b6-95c4-ffbf12315485" configVersion="133c7426b4dd4241a53edeb838a34f8500000000">
+		<Metadata name="InformationRegister.БронированиеНомеров" id="a06e1a60-e4c2-40b6-95c4-ffbf12315485" configVersion="7aae468c7fe226459a0e6a8d86f7f94800000000">
 			<Metadata name="InformationRegister.БронированиеНомеров.Resource.ДатаКонца" id="3604feed-122b-4187-98ea-708ae616ca3d"/>
 			<Metadata name="InformationRegister.БронированиеНомеров.Attribute.Гость" id="536c0914-feef-48d5-af19-8e5f488843d7"/>
 			<Metadata name="InformationRegister.БронированиеНомеров.Dimension.Номер" id="5cc23c01-b2eb-489b-af8d-0765c9da9d51"/>
@@ -221,26 +246,27 @@
 			<Metadata name="InformationRegister.БронированиеНомеров.Resource.ДатаНачала" id="85a71f9b-259c-46ab-98ff-4ea9131bc6f9"/>
 			<Metadata name="InformationRegister.БронированиеНомеров.Attribute.СтатусБрони" id="95e279be-d18d-42ec-bf9e-62ff8b8dedb4"/>
 		</Metadata>
-		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений" id="e80e6137-d256-4c7d-bda3-f5638b71e2a1" configVersion="07704490de68db40b45664d2462e165b00000000">
+		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений" id="e80e6137-d256-4c7d-bda3-f5638b71e2a1" configVersion="1e2c11f916a9b842a213b0581a1dce1300000000">
 			<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Resource.ВремяНачалаРаботы" id="1bd27248-9c7c-41ac-b841-c4a736ebf3dc"/>
 			<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Resource.ВремяОкончанияРаботы" id="2cc0ddb4-f003-40be-a2e9-01dd4db70c47"/>
 			<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Dimension.Дата" id="e1eccaf6-eebe-480b-9786-727e138764aa"/>
 			<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Dimension.Помещение" id="ecbf0450-97e1-4fdf-b60f-944bfe8c03f9"/>
 		</Metadata>
-		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Form.ФормаЗаписи" id="62307d63-0095-469b-bb36-63b886347503" configVersion="bba71e6777405c478b79df28b08ef7e100000000"/>
-		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Form.ФормаЗаписи.Form" id="62307d63-0095-469b-bb36-63b886347503.0" configVersion="6274041b9091b245ac28c7432d549c8e00000000"/>
-		<Metadata name="InformationRegister.СтоимостьНомеров" id="4b9deda7-8879-4e45-ba7f-756f928a96db" configVersion="0787193b887f4a4cbada9e09eab15f7900000000">
+		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Form.ФормаЗаписи" id="62307d63-0095-469b-bb36-63b886347503" configVersion="0e25a7f47176294f891e7fb1452852ff00000000"/>
+		<Metadata name="InformationRegister.РасписаниеДоступностиПомещений.Form.ФормаЗаписи.Form" id="62307d63-0095-469b-bb36-63b886347503.0" configVersion="f417328c4bf97342aed30b315482f13f00000000"/>
+		<Metadata name="InformationRegister.СтоимостьНомеров" id="4b9deda7-8879-4e45-ba7f-756f928a96db" configVersion="97d3d298685b2e4da982fbe537f8f9ee00000000">
 			<Metadata name="InformationRegister.СтоимостьНомеров.Dimension.МаксимальноеКоличествоГостей" id="79a28f73-1e62-4f67-b26c-5ddacda3201c"/>
 			<Metadata name="InformationRegister.СтоимостьНомеров.Resource.Стоимость" id="9b0ae35f-ad60-41ec-8f76-6b0ff7731455"/>
 			<Metadata name="InformationRegister.СтоимостьНомеров.Dimension.ТипНомера" id="ffda4414-2772-4a42-a069-61cab77573eb"/>
 		</Metadata>
-		<Metadata name="InformationRegister.СтоимостьНомеров.Form.ФормаЗаписи" id="6ef19d63-b8f5-4667-a79f-2eb3d3d237d3" configVersion="ea03a56f1ed2084fa0074d8360444c1700000000"/>
-		<Metadata name="InformationRegister.СтоимостьНомеров.Form.ФормаЗаписи.Form" id="6ef19d63-b8f5-4667-a79f-2eb3d3d237d3.0" configVersion="0c7e1f713f15d14192f8c9b773fbeb9e00000000"/>
-		<Metadata name="InformationRegister.СтоимостьУслуг" id="6fb239d2-fb9d-4b59-9a0a-35729ea15b84" configVersion="0ba5965d37ea6c45b6c6238163fac31a00000000">
+		<Metadata name="InformationRegister.СтоимостьНомеров.Form.ФормаЗаписи" id="6ef19d63-b8f5-4667-a79f-2eb3d3d237d3" configVersion="b09dba79ff508343855c8b9cdbcc82a300000000"/>
+		<Metadata name="InformationRegister.СтоимостьНомеров.Form.ФормаЗаписи.Form" id="6ef19d63-b8f5-4667-a79f-2eb3d3d237d3.0" configVersion="8713e4d1476fec4baf62f292a0f28afe00000000"/>
+		<Metadata name="InformationRegister.СтоимостьУслуг" id="6fb239d2-fb9d-4b59-9a0a-35729ea15b84" configVersion="4d24765dd0962a4ba3570809d734196b00000000">
 			<Metadata name="InformationRegister.СтоимостьУслуг.Attribute.Сотрудник" id="03c510db-93d2-4ecd-9a9c-6ae4c955c65c"/>
 			<Metadata name="InformationRegister.СтоимостьУслуг.Dimension.Услуга" id="45b415a4-3e02-488c-94f5-3810be438188"/>
 			<Metadata name="InformationRegister.СтоимостьУслуг.Resource.Стоимость" id="c3e23fbe-196a-46a4-8cb4-4cac576d5503"/>
 		</Metadata>
+<<<<<<< Updated upstream
 		<Metadata name="InformationRegister.СтоимостьУслуг.Form.ФормаЗаписи" id="74cfa4f4-199b-4fd5-8335-7093955b32cc" configVersion="040b90bbb5489f4b97c2a3e5a3b4aa3200000000"/>
 		<Metadata name="InformationRegister.СтоимостьУслуг.Form.ФормаЗаписи.Form" id="74cfa4f4-199b-4fd5-8335-7093955b32cc.0" configVersion="d30dab2951ff424f983a5c9081124e3f00000000"/>
 		<Metadata name="InformationRegister.СтоимостьУслуг.RecordSetModule" id="6fb239d2-fb9d-4b59-9a0a-35729ea15b84.1" configVersion="9fb1aeb56824344d91db3890ba7e8af400000000"/>
@@ -274,5 +300,34 @@
 		<Metadata name="ScheduledJob.СнятиеБрони.Schedule" id="e80daf43-1948-4d71-8eb1-341f783c0998.0" configVersion="d2f146bb60190544aaee10799e737ae300000000"/>
 		<Metadata name="Subsystem.БронированиеНомеров" id="c940a47e-5a5a-4fc4-9eec-543b435bebdc" configVersion="ca41374ec9e50142ba35246ca12ed69a00000000"/>
 		<Metadata name="Subsystem.УслугиИРазмещениеГостей" id="d135e939-2f7e-4426-988b-6753ec11cacf" configVersion="a1a9be625e61684fb2606943ef523b3300000000"/>
+=======
+		<Metadata name="InformationRegister.СтоимостьУслуг.Form.ФормаЗаписи" id="74cfa4f4-199b-4fd5-8335-7093955b32cc" configVersion="d60f80257c8a1d45be5ef2a73e1e030100000000"/>
+		<Metadata name="InformationRegister.СтоимостьУслуг.Form.ФормаЗаписи.Form" id="74cfa4f4-199b-4fd5-8335-7093955b32cc.0" configVersion="cc85e40f53ae064497cf68192ff9085300000000"/>
+		<Metadata name="InformationRegister.СтоимостьУслуг.RecordSetModule" id="6fb239d2-fb9d-4b59-9a0a-35729ea15b84.1" configVersion="c85d68288318c142b0ab5ca39ca68e0800000000"/>
+		<Metadata name="Language.Русский" id="3865a799-21d1-4a01-a61f-82ecaf91a492" configVersion="b4ccc17db60db341af7f8cfe251354fc00000000"/>
+		<Metadata name="Report.ДоходыРасходы" id="1038561e-b8f1-4f35-be44-d4691c6a0876" configVersion="a2751fc622ddb548ac3460e8ba2bc24200000000"/>
+		<Metadata name="Report.ДоходыРасходы.Template.Макет1" id="2e1663e2-6b96-45e3-9fd2-ef257182e446" configVersion="d0e2feb560bd1f42ad231e887618233200000000"/>
+		<Metadata name="Report.ДоходыРасходы.Template.Макет1.Template" id="2e1663e2-6b96-45e3-9fd2-ef257182e446.0" configVersion="3bb2bdec1f24c44089571e291ac47b6000000000"/>
+		<Metadata name="Report.ОтчетПоЗабронированнымНомерам" id="f131286d-8521-4d12-ae3d-79429b8457d0" configVersion="90cdb0c13bd43742b1490e8786ecfc3600000000"/>
+		<Metadata name="Report.ОтчетПоЗабронированнымНомерам.Template.ОсновнаяСхемаКомпоновкиДанных" id="d2295897-477d-48f5-875e-f56eb5da9b68" configVersion="c6a2d4262ab03a479ef27bd519c759bc00000000"/>
+		<Metadata name="Report.ОтчетПоЗабронированнымНомерам.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="d2295897-477d-48f5-875e-f56eb5da9b68.0" configVersion="a4f6da4c1e708e47b3f3c9b22b5a68ac00000000"/>
+		<Metadata name="Report.ПродажаУслуг" id="72cd606a-dbe7-44f2-851c-23a30a01ad6d" configVersion="f76b34da3da259469530bd57b814060200000000"/>
+		<Metadata name="Report.ПродажаУслуг.Template.Макет" id="1a6de790-ef53-42b0-a4f2-7f3a8ef3c204" configVersion="40c8d9896c8f7148954a0582eababce900000000"/>
+		<Metadata name="Report.ПродажаУслуг.Template.Макет.Template" id="1a6de790-ef53-42b0-a4f2-7f3a8ef3c204.0" configVersion="f308b7f9cedbed42805b859f3853caca00000000"/>
+		<Metadata name="Role.Администратор" id="e241badd-9def-40c1-9871-eb583334fa67" configVersion="487e68a32539e54eb6ada2bdcc70692100000000"/>
+		<Metadata name="Role.Администратор.Rights" id="e241badd-9def-40c1-9871-eb583334fa67.0" configVersion="c3ac03f242ef934db6ca6346eb94b52e00000000"/>
+		<Metadata name="Role.Кассир" id="eb089a3d-11e5-461f-b7b8-7b91d2b3e16f" configVersion="f8a065b62071be4b83a972e037218a2600000000"/>
+		<Metadata name="Role.Кассир.Rights" id="eb089a3d-11e5-461f-b7b8-7b91d2b3e16f.0" configVersion="0bf42e58a6e32a42b18b49de4364d65900000000"/>
+		<Metadata name="Role.ОбслуживающийПерсонал" id="c89b03f2-05f5-4b65-9fa4-e7e3de8c4bfd" configVersion="1644bb96591ef04abedf43bddffec4a300000000"/>
+		<Metadata name="Role.ОбслуживающийПерсонал.Rights" id="c89b03f2-05f5-4b65-9fa4-e7e3de8c4bfd.0" configVersion="aaee17f7351e2b4aa73edec8e2ecf64600000000"/>
+		<Metadata name="Role.Портье" id="d993c4eb-0bc8-4632-a92a-b8273c5e7df9" configVersion="9109024cef5cda418091af5fbf7c2cf000000000"/>
+		<Metadata name="Role.Портье.Rights" id="d993c4eb-0bc8-4632-a92a-b8273c5e7df9.0" configVersion="073ad6f9cbed964eb9f47b0f684e042d00000000"/>
+		<Metadata name="Role.Управляющий" id="6de3613d-871a-455b-9332-d9aa89fa13eb" configVersion="d557b42282d0f14eb5bcbb9f60bd488500000000"/>
+		<Metadata name="Role.Управляющий.Rights" id="6de3613d-871a-455b-9332-d9aa89fa13eb.0" configVersion="0dbd8d5682d7c94fb124a8c6a1f8e37500000000"/>
+		<Metadata name="ScheduledJob.СнятиеБрони" id="e80daf43-1948-4d71-8eb1-341f783c0998" configVersion="3423e7ae9e89e347b87e6b51424494e200000000"/>
+		<Metadata name="ScheduledJob.СнятиеБрони.Schedule" id="e80daf43-1948-4d71-8eb1-341f783c0998.0" configVersion="29fe19efc77309438fcc0875b52d1bfd00000000"/>
+		<Metadata name="Subsystem.БронированиеНомеров" id="c940a47e-5a5a-4fc4-9eec-543b435bebdc" configVersion="12a228998596e14181088fe46f31d8df00000000"/>
+		<Metadata name="Subsystem.УслугиИРазмещениеГостей" id="d135e939-2f7e-4426-988b-6753ec11cacf" configVersion="f2f780899ccb434da25233bcf82999f000000000"/>
+>>>>>>> Stashed changes
 	</ConfigVersions>
 </ConfigDumpInfo>

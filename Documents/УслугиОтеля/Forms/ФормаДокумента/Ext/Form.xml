@@ -5,21 +5,6 @@
 	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<ChildItems>
-		<InputField name="Номер" id="1">
-			<DataPath>Объект.Number</DataPath>
-			<EditMode>EnterOnInput</EditMode>
-			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
-			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
-		</InputField>
-		<InputField name="Дата" id="4">
-			<DataPath>Объект.Date</DataPath>
-			<EditMode>EnterOnInput</EditMode>
-			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
-			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
-			<Events>
-				<Event name="OnChange">ДатаПриИзменении</Event>
-			</Events>
-		</InputField>
 		<InputField name="Гость" id="7">
 			<DataPath>Объект.Гость</DataPath>
 			<EditMode>EnterOnInput</EditMode>
@@ -63,6 +48,9 @@
 				<ContextMenu name="УслугиУправлениеПоискомКонтекстноеМеню" id="21"/>
 				<ExtendedTooltip name="УслугиУправлениеПоискомРасширеннаяПодсказка" id="22"/>
 			</SearchControlAddition>
+			<Events>
+				<Event name="OnChange">УслугиУслугаПриИзменении</Event>
+			</Events>
 			<ChildItems>
 				<LabelField name="УслугиНомерСтроки" id="23">
 					<DataPath>Объект.Услуги.LineNumber</DataPath>
@@ -81,6 +69,9 @@
 					<EditMode>EnterOnInput</EditMode>
 					<ContextMenu name="УслугиКоличествоКонтекстноеМеню" id="30"/>
 					<ExtendedTooltip name="УслугиКоличествоРасширеннаяПодсказка" id="31"/>
+					<Events>
+						<Event name="OnChange">УслугиКоличествоПриИзменении</Event>
+					</Events>
 				</InputField>
 				<InputField name="УслугиЦена" id="32">
 					<DataPath>Объект.Услуги.Цена</DataPath>

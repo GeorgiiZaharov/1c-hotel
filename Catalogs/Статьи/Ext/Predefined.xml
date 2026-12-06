@@ -13,7 +13,7 @@
 		<IsFolder>false</IsFolder>
 	</Item>
 	<Item id="c29b7fb6-f15f-4e0a-8cdf-789ac88db2b2">
-		<Name>РасходыНаУслугиБанка</Name>
+		<Name>РасходыНаУслугиБанков</Name>
 		<Code>000000003</Code>
 		<Description>Расходы на услуги банка</Description>
 		<IsFolder>false</IsFolder>

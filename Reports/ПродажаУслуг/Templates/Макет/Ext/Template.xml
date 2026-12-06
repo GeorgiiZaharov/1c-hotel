@@ -14,6 +14,10 @@
 			</role>
 		</field>
 		<field xsi:type="DataSetFieldField">
+			<dataPath>Вид</dataPath>
+			<field>Вид</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
 			<dataPath>Услуга</dataPath>
 			<field>Услуга</field>
 			<role>
@@ -21,6 +25,7 @@
 			</role>
 		</field>
 		<field xsi:type="DataSetFieldField">
+<<<<<<< Updated upstream
 			<dataPath>Вид</dataPath>
 			<field>Вид</field>
 		</field>
@@ -31,6 +36,14 @@
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Продано</v8:content>
+=======
+			<dataPath>Долг</dataPath>
+			<field>Долг</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Долг</v8:content>
+>>>>>>> Stashed changes
 				</v8:item>
 			</title>
 		</field>
@@ -45,17 +58,27 @@
 			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
+<<<<<<< Updated upstream
 			<dataPath>Долг</dataPath>
 			<field>Долг</field>
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Долг</v8:content>
+=======
+			<dataPath>Продано</dataPath>
+			<field>Продано</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Продано</v8:content>
+>>>>>>> Stashed changes
 				</v8:item>
 			</title>
 		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
+<<<<<<< Updated upstream
 	ЗадолженностьПоУслугамОбороты.Гость,
 	ЗадолженностьПоУслугамОбороты.Услуга,
 	ЗадолженностьПоУслугамОбороты.СуммаОборот КАК Продано,
@@ -68,6 +91,50 @@
 			Вид = &amp;Оплачено) КАК ЗадолженностьПоУслугамОбороты1
 		ПО ЗадолженностьПоУслугамОбороты.Гость = ЗадолженностьПоУслугамОбороты1.Гость
 		И ЗадолженностьПоУслугамОбороты.Услуга = ЗадолженностьПоУслугамОбороты1.Услуга</query>
+=======
+    Данные.Гость КАК Гость,
+    Данные.Услуга КАК Услуга,
+    ЕСТЬNULL(Продажи.СуммаОборот, 0) КАК Продано,
+    ЕСТЬNULL(Оплаты.СуммаОборот, 0) КАК Оплачено,
+    ЕСТЬNULL(Продажи.СуммаОборот, 0) -
+        ЕСТЬNULL(Оплаты.СуммаОборот, 0) КАК Долг
+
+ИЗ
+    (ВЫБРАТЬ
+        Обороты.Гость КАК Гость,
+        Обороты.Услуга КАК Услуга
+    ИЗ
+        РегистрНакопления.ЗадолженностьПоУслугам.Обороты(
+            &amp;НачалоПериода,
+            &amp;КонецПериода
+        ) КАК Обороты
+
+    СГРУППИРОВАТЬ ПО
+        Обороты.Гость,
+        Обороты.Услуга) КАК Данные
+
+    ЛЕВОЕ СОЕДИНЕНИЕ
+        РегистрНакопления.ЗадолженностьПоУслугам.Обороты(
+            &amp;НачалоПериода,
+            &amp;КонецПериода,
+            ,
+            Вид = ЗНАЧЕНИЕ(Перечисление.ВидДвижения.Продажа)
+        ) КАК Продажи
+
+    ПО Данные.Гость = Продажи.Гость
+        И Данные.Услуга = Продажи.Услуга
+
+    ЛЕВОЕ СОЕДИНЕНИЕ
+        РегистрНакопления.ЗадолженностьПоУслугам.Обороты(
+            &amp;НачалоПериода,
+            &amp;КонецПериода,
+            ,
+            Вид = ЗНАЧЕНИЕ(Перечисление.ВидДвижения.Оплата)
+        ) КАК Оплаты
+
+    ПО Данные.Гость = Оплаты.Гость
+        И Данные.Услуга = Оплаты.Услуга</query>
+>>>>>>> Stashed changes
 	</dataSet>
 	<parameter>
 		<name>НачалоПериода</name>
@@ -172,21 +239,6 @@
 				</dcsset:order>
 				<dcsset:selection>
 					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
-					<dcsset:item xsi:type="dcsset:SelectedItemField">
-						<dcsset:field>Гость</dcsset:field>
-					</dcsset:item>
-					<dcsset:item xsi:type="dcsset:SelectedItemField">
-						<dcsset:field>Долг</dcsset:field>
-					</dcsset:item>
-					<dcsset:item xsi:type="dcsset:SelectedItemField">
-						<dcsset:field>Оплачено</dcsset:field>
-					</dcsset:item>
-					<dcsset:item xsi:type="dcsset:SelectedItemField">
-						<dcsset:field>Продано</dcsset:field>
-					</dcsset:item>
-					<dcsset:item xsi:type="dcsset:SelectedItemField">
-						<dcsset:field>Услуга</dcsset:field>
-					</dcsset:item>
 				</dcsset:selection>
 			</dcsset:item>
 		</dcsset:settings>

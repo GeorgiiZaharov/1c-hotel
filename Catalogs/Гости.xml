@@ -299,8 +299,8 @@
 			<QuickChoice>false</QuickChoice>
 			<ChoiceMode>BothWays</ChoiceMode>
 			<InputByString>
-				<xr:Field>Catalog.Гости.StandardAttribute.Description</xr:Field>
 				<xr:Field>Catalog.Гости.StandardAttribute.Code</xr:Field>
+				<xr:Field>Catalog.Гости.StandardAttribute.Description</xr:Field>
 			</InputByString>
 			<SearchStringModeOnInputByString>Begin</SearchStringModeOnInputByString>
 			<FullTextSearchOnInputByString>DontUse</FullTextSearchOnInputByString>

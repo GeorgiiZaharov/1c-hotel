@@ -17,7 +17,7 @@
 			<Metadata name="AccumulationRegister.ЗадолженностьПоУслугам.Dimension.Гость" id="e004d20b-dc22-44b7-b94c-dd183cb8dc19"/>
 			<Metadata name="AccumulationRegister.ЗадолженностьПоУслугам.Resource.Сумма" id="f5cb8196-60f3-4af0-aeb5-ca2090656c15"/>
 		</Metadata>
-		<Metadata name="Catalog.Гости" id="2d89a955-8c1b-4303-9dec-289c431db56b" configVersion="c856908d3d413446a25ba34e6130b0eb00000000">
+		<Metadata name="Catalog.Гости" id="2d89a955-8c1b-4303-9dec-289c431db56b" configVersion="33c14511cfed4b4caa3ea88782dd8c3c00000000">
 			<Metadata name="Catalog.Гости.Attribute.СерияНомер" id="2ffd2337-8a0c-4838-b6c4-4b5fa94bfd78"/>
 			<Metadata name="Catalog.Гости.Attribute.Имя" id="6f68ef0a-54ff-493f-b7b4-25f81be94880"/>
 			<Metadata name="Catalog.Гости.Attribute.Отчество" id="900707d9-ee85-45fc-8c55-31c84ef82998"/>
@@ -60,16 +60,17 @@
 			<Metadata name="Catalog.Статьи.Attribute.ВидСтатьи" id="1d6b6e20-460e-4a44-9471-c88f20e77c3b"/>
 		</Metadata>
 		<Metadata name="Catalog.Статьи.Predefined" id="dd426c84-0b54-41e2-9057-32361d51248f.1c" configVersion="30dd9c9bf0cb6448b25192ae44f6d25b00000000"/>
-		<Metadata name="Catalog.Услуги" id="a46dab61-e0b5-4c71-8455-2bd7ab452f9e" configVersion="cdbecec37d356d4f9ee00fd0cabe1fa600000000">
+		<Metadata name="Catalog.Услуги" id="a46dab61-e0b5-4c71-8455-2bd7ab452f9e" configVersion="2046601b2c726648bb3b3714bf17671000000000">
 			<Metadata name="Catalog.Услуги.Attribute.ЕдиницаИзмерения" id="1f660833-df4d-437a-a66d-5f6b76cca7d5"/>
 			<Metadata name="Catalog.Услуги.Attribute.Помещение" id="4fc325fd-77e6-4789-979f-305662835170"/>
 			<Metadata name="Catalog.Услуги.Attribute.Описание" id="687d5295-e6ad-4ac9-aee4-3e28e64045bc"/>
+			<Metadata name="Catalog.Услуги.Attribute.НазваниеУслуги" id="6e77eeda-3cb1-4265-8ccc-1bf6acc15881"/>
 		</Metadata>
 		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента" id="fadb56a4-0602-43cc-95a6-97f5897a9a89" configVersion="ddd5347021c9904e94aa692bf440633c00000000"/>
 		<Metadata name="Catalog.Услуги.Form.ФормаЭлемента.Form" id="fadb56a4-0602-43cc-95a6-97f5897a9a89.0" configVersion="9c6eef5a069d21428a46f1ff5707496100000000"/>
 		<Metadata name="CommonModule.АвтоматическоеСнятиеБрони" id="4a5f3e65-ca53-4bfd-b5e6-3a2dc17e3be6" configVersion="c89d0a8b8a944b43b097b757b3b7485f00000000"/>
 		<Metadata name="CommonModule.АвтоматическоеСнятиеБрони.Module" id="4a5f3e65-ca53-4bfd-b5e6-3a2dc17e3be6.0" configVersion="e218243a15b0454e995b4ae1d9a1314500000000"/>
-		<Metadata name="Configuration.Конфигурация" id="007e2479-9bb3-4dbc-a2c3-2e33e0b02c1b" configVersion="5aff4e1ded911845b075c80dd061065a00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="007e2479-9bb3-4dbc-a2c3-2e33e0b02c1b" configVersion="22f17543bb9a344c9478ee8ea2ebd7e800000000"/>
 		<Metadata name="Document.АрендаПомещений" id="8b087b37-30a7-4f61-8a50-34e796315ca0" configVersion="2964214db57a9f40aabd22f3be2d8c9500000000">
 			<Metadata name="Document.АрендаПомещений.Attribute.ВремяНачала" id="011deef3-0b35-4931-b98b-a08e164894f2"/>
 			<Metadata name="Document.АрендаПомещений.Attribute.ВремяОкончания" id="1a7dfd20-b587-47f9-8421-9d72b402ad6b"/>
@@ -92,7 +93,7 @@
 			<Metadata name="Document.БронированиеНомера.TabularSection.Услуги.Attribute.Услуга" id="d6a84036-9655-4e21-a657-63e8b6f9aad9"/>
 			<Metadata name="Document.БронированиеНомера.Attribute.БронируемыйНомер" id="da10ff1f-3703-4a02-a4d9-4093b89f8daa"/>
 		</Metadata>
-		<Metadata name="Document.БронированиеНомера.Form.ФормаДокумента" id="1142ad42-6976-4013-a71c-e9bf5bc3cf7d" configVersion="b883c798b2764e4ca30f032ebf3862f900000000"/>
+		<Metadata name="Document.БронированиеНомера.Form.ФормаДокумента" id="1142ad42-6976-4013-a71c-e9bf5bc3cf7d" configVersion="69b89740b5a3c240979bc92caabfbca100000000"/>
 		<Metadata name="Document.БронированиеНомера.Form.ФормаДокумента.Form" id="1142ad42-6976-4013-a71c-e9bf5bc3cf7d.0" configVersion="1ab7fc86e1b8524689e06e25b788856f00000000"/>
 		<Metadata name="Document.БронированиеНомера.ObjectModule" id="aac54e13-cfd2-4d13-9bdd-9dfaf1b16900.0" configVersion="de7fd84c837d8740b58c17628fc51ac400000000"/>
 		<Metadata name="Document.НачислениеЗарплаты" id="971c31e8-3c0c-4864-9bf0-07d1740d1d52" configVersion="fd8c73715d5bfe449313501b8cb6ca3500000000">
@@ -253,12 +254,12 @@
 		<Metadata name="Report.ОтчетПоЗабронированнымНомерам" id="f131286d-8521-4d12-ae3d-79429b8457d0" configVersion="b5702e0017b5a444876dac76e4d75d1600000000"/>
 		<Metadata name="Report.ОтчетПоЗабронированнымНомерам.Template.ОсновнаяСхемаКомпоновкиДанных" id="d2295897-477d-48f5-875e-f56eb5da9b68" configVersion="4bb7ca2d47345548bec2bcd3d5a5a34a00000000"/>
 		<Metadata name="Report.ОтчетПоЗабронированнымНомерам.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="d2295897-477d-48f5-875e-f56eb5da9b68.0" configVersion="0e8754934b505e4db32590a571f8f01400000000"/>
-		<Metadata name="Report.ПродажаУслуг" id="72cd606a-dbe7-44f2-851c-23a30a01ad6d" configVersion="8e6e43d145775f4c915d90a271c7462000000000"/>
-		<Metadata name="Report.ПродажаУслуг.Help" id="72cd606a-dbe7-44f2-851c-23a30a01ad6d.1" configVersion="bdc5719be02ee645b16f244d9eb2fcbb00000000"/>
-		<Metadata name="Report.ПродажаУслуг.ManagerModule" id="72cd606a-dbe7-44f2-851c-23a30a01ad6d.2" configVersion="b097793277b524429d6a862d95baa9b300000000"/>
-		<Metadata name="Report.ПродажаУслуг.ObjectModule" id="72cd606a-dbe7-44f2-851c-23a30a01ad6d.0" configVersion="70827445ba1ef744a9234e927dadf75300000000"/>
-		<Metadata name="Report.ПродажаУслуг.Template.Макет" id="1a6de790-ef53-42b0-a4f2-7f3a8ef3c204" configVersion="e9672c515b86e04ea483ce64084fb2c500000000"/>
-		<Metadata name="Report.ПродажаУслуг.Template.Макет.Template" id="1a6de790-ef53-42b0-a4f2-7f3a8ef3c204.0" configVersion="0782d3ce45a731488c07aa564ea82ba700000000"/>
+		<Metadata name="Report.ПродажаУслуг" id="8fcecbd7-5098-47b8-a612-d6544ba56d68" configVersion="88c79ca1e283964d8b52e4da1df87b2a00000000"/>
+		<Metadata name="Report.ПродажаУслуг.Help" id="8fcecbd7-5098-47b8-a612-d6544ba56d68.1" configVersion="ddf9ced545e5d1488293de84ad8b875b00000000"/>
+		<Metadata name="Report.ПродажаУслуг.ManagerModule" id="8fcecbd7-5098-47b8-a612-d6544ba56d68.2" configVersion="776011feff40ff428f8dcefcc28db4a600000000"/>
+		<Metadata name="Report.ПродажаУслуг.ObjectModule" id="8fcecbd7-5098-47b8-a612-d6544ba56d68.0" configVersion="978bfb4df84ed144b3fb40ff3c60049a00000000"/>
+		<Metadata name="Report.ПродажаУслуг.Template.Макет" id="1a44546e-352e-4255-8c6c-894d9d32bac6" configVersion="35a75e2a80cd1a4cb0580e29783de83e00000000"/>
+		<Metadata name="Report.ПродажаУслуг.Template.Макет.Template" id="1a44546e-352e-4255-8c6c-894d9d32bac6.0" configVersion="154d6796c9d85d4eb5e16b6b5763e5a000000000"/>
 		<Metadata name="Role.Администратор" id="e241badd-9def-40c1-9871-eb583334fa67" configVersion="ae72b08de7ac0d42a68794b932df83e100000000"/>
 		<Metadata name="Role.Администратор.Rights" id="e241badd-9def-40c1-9871-eb583334fa67.0" configVersion="b3bb13342e482940b55481a5a285a56800000000"/>
 		<Metadata name="Role.Кассир" id="eb089a3d-11e5-461f-b7b8-7b91d2b3e16f" configVersion="ecff1d2ccea79647ab9da7173077c79400000000"/>
@@ -271,7 +272,7 @@
 		<Metadata name="Role.Управляющий.Rights" id="6de3613d-871a-455b-9332-d9aa89fa13eb.0" configVersion="7a75586176da6c4b953fe61912763f6300000000"/>
 		<Metadata name="ScheduledJob.СнятиеБрони" id="e80daf43-1948-4d71-8eb1-341f783c0998" configVersion="2dd12940d67bd249a027af79004c2c8200000000"/>
 		<Metadata name="ScheduledJob.СнятиеБрони.Schedule" id="e80daf43-1948-4d71-8eb1-341f783c0998.0" configVersion="d2f146bb60190544aaee10799e737ae300000000"/>
-		<Metadata name="Subsystem.БронированиеНомеров" id="c940a47e-5a5a-4fc4-9eec-543b435bebdc" configVersion="c559425f6adcd94483c59b4d04ff87a400000000"/>
-		<Metadata name="Subsystem.УслугиИРазмещениеГостей" id="d135e939-2f7e-4426-988b-6753ec11cacf" configVersion="fe250db728b35a40848b85197acbb7ec00000000"/>
+		<Metadata name="Subsystem.БронированиеНомеров" id="c940a47e-5a5a-4fc4-9eec-543b435bebdc" configVersion="ca41374ec9e50142ba35246ca12ed69a00000000"/>
+		<Metadata name="Subsystem.УслугиИРазмещениеГостей" id="d135e939-2f7e-4426-988b-6753ec11cacf" configVersion="a1a9be625e61684fb2606943ef523b3300000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

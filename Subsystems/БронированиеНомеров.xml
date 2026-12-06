@@ -23,7 +23,6 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Услуги</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СтоимостьНомеров</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.БронированиеНомеров</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Гости</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.БронированиеНомера</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтменаБрони</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СтоимостьУслуг</xr:Item>
